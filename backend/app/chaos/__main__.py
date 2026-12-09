@@ -43,6 +43,13 @@ from .supervisor import StartupError, Supervisor
 
 DATA = Path(__file__).resolve().parent.parent.parent.parent / "data"
 RUNS = DATA / "chaos" / "runs"
+PROGRESS_SECONDS = 5.0
+
+_PROGRESS_SQL = """
+SELECT c.table_id, t.status AS table_status, c.status, COUNT(*) AS n, t.rowid AS created
+FROM cells c JOIN tables t ON t.id = c.table_id
+GROUP BY c.table_id, c.status
+"""
 
 
 async def _collect(h: Harness, run: RunData) -> None:
@@ -66,12 +73,43 @@ async def _collect(h: Harness, run: RunData) -> None:
     run.start_calls = dict(h.start_calls)
 
 
+def _progress_line(rows: list[dict[str, Any]], elapsed: float) -> str:
+    tables: dict[str, dict[str, Any]] = {}
+    for r in rows:
+        t = tables.setdefault(r["table_id"], {"status": r["table_status"], "created": r["created"], "cells": {}})
+        t["cells"][r["status"]] = r["n"]
+    parts = []
+    for tid, t in sorted(tables.items(), key=lambda kv: kv[1]["created"]):
+        if t["status"] == "draft":
+            continue
+        cells = t["cells"]
+        part = f"{tid[:8]} {cells.get('done', 0)}/{sum(cells.values())} done"
+        if cells.get("working"):
+            part += f", {cells['working']} working"
+        if cells.get("failed"):
+            part += f", {cells['failed']} failed"
+        parts.append(part)
+    return f"  [{elapsed:4.0f}s] " + (" · ".join(parts) or "no tables started yet")
+
+
+async def _print_progress(db: Path, started: float) -> None:
+    """Print one line per running table every PROGRESS_SECONDS while the scenario runs."""
+    while True:
+        await asyncio.sleep(PROGRESS_SECONDS)
+        try:
+            rows = await asyncio.to_thread(read_rows, db, _PROGRESS_SQL)
+        except Exception:
+            continue
+        print(_progress_line(rows, time.time() - started), flush=True)
+
+
 async def run_once(scenario: Scenario, *, redis_url: str) -> tuple[RunData, Path]:
     cfg = scenario.config
     run_dir = Path(tempfile.mkdtemp(prefix=f"chaos-{scenario.name}-"))
     sup = Supervisor(cfg, redis_url=redis_url, run_dir=run_dir)
     run = RunData(config=cfg)
     try:
+        print(f"{scenario.name}: starting the system (fake LLM, fixture index, API, workers)...", flush=True)
         try:
             await asyncio.to_thread(sup.start)
         except StartupError as e:
@@ -81,6 +119,8 @@ async def run_once(scenario: Scenario, *, redis_url: str) -> tuple[RunData, Path
                 httpx.AsyncClient(base_url=sup.fake_url, timeout=30) as fake:
             h = Harness(sup, api, fake)
             run.started_at = time.time()
+            print(f"{scenario.name}: running the scenario; progress every {PROGRESS_SECONDS:.0f}s", flush=True)
+            progress = asyncio.create_task(_print_progress(sup.db_path, run.started_at))
             try:
                 await asyncio.wait_for(scenario.run(h), cfg.timeout)
             except asyncio.TimeoutError:
@@ -88,6 +128,9 @@ async def run_once(scenario: Scenario, *, redis_url: str) -> tuple[RunData, Path
             except Exception as e:
                 run.error = f"scenario raised {e!r}"
                 traceback.print_exc()
+            finally:
+                progress.cancel()
+            print(f"{scenario.name}: scenario finished; checking invariants...", flush=True)
             await h.settle()
             run.ended_at = time.time()
             await _collect(h, run)

@@ -27,4 +27,4 @@ The documents are in `data/documents/`, one folder per arbitrator. They are synt
 
 ## The interview
 
-Your walkthrough, then a deep dive into one part of the system (possibly a production scenario to work through), then a design discussion about where the system goes next, then your questions for us. We'll interrupt and sometimes disagree with you on purpose. If you still think you're right, say so and tell us why.
+Your walkthrough, then a deep dive into one part of the system (possibly a production scenario to work through), then a design discussion about where the system goes next, then your questions for us.
