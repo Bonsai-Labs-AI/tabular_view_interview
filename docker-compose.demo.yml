@@ -1,0 +1,29 @@
+# Demo mode: the app runs against the fake OpenAI server, so no tokens are spent.
+#
+#   docker compose -f docker-compose.yml -f docker-compose.demo.yml up -d --build
+#
+# Column proposal returns a fixed set of columns, and cells fill with
+# "Fake answer: ..." citing passages from each arbitrator's index. Demo tables
+# live in their own SQLite file, separate from real runs.
+x-demo-env: &demo-env
+  OPENAI_BASE_URL: http://fake-llm:8900/v1
+  OPENAI_API_KEY: fake
+  DATABASE_URL: sqlite+aiosqlite:////db/demo.db
+
+services:
+  fake-llm:
+    build: ./backend
+    command: uvicorn app.chaos.fake_llm:app --host 0.0.0.0 --port 8900 --log-level warning
+    environment:
+      FAKE_LLM_PROFILE: >-
+        {"default": {"turns": 3, "turn_latency_ms": [800, 2000], "synthesis_latency_ms": [1000, 2500]}}
+    volumes:
+      - ./backend/app:/app/app
+
+  backend:
+    environment: *demo-env
+    depends_on: [fake-llm]
+
+  worker:
+    environment: *demo-env
+    depends_on: [fake-llm]

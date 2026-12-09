@@ -1,0 +1,3106 @@
+{
+  "questions": [
+    {
+      "question_id": "arb_1-interest-compound",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance awarded compound interest? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 7,
+        "max": 7
+      },
+      "cases": [
+        {
+          "case": "Altius Group v. Meridian Solar Ltd (UNCITRAL Case No. Case 2012/007)",
+          "filename": "final_award_altius_group_v_meridian_solar.md",
+          "paragraph": 205,
+          "page": 31
+        },
+        {
+          "case": "Cascade Pharma v. Helios Labs (ICC Case No. 22011/ABR)",
+          "filename": "final_award_cascade_pharma_v_helios_labs.md",
+          "paragraph": 195,
+          "page": 28
+        },
+        {
+          "case": "Crestwave Technologies v. Orion Maritime (SIAC Case No. /2015/0987)",
+          "filename": "final_award_crestwave_technologies_v_orion.md",
+          "paragraph": 93,
+          "page": 14
+        },
+        {
+          "case": "Solaris Tech v. Vantage Power Ltd (AAA-ICDR Case No. 01-18-0011-3456)",
+          "filename": "final_award_solaris_tech_v_vantage_power_l.md",
+          "paragraph": 180,
+          "page": 29
+        },
+        {
+          "case": "Solaris Utilities v. Ridgeview Energy Partners (SIAC Case No. /2020/0028)",
+          "filename": "final_award_solaris_utilities_v_ridgeview.md",
+          "paragraph": 132,
+          "page": 21
+        },
+        {
+          "case": "Centurion Textiles v. Global Fabrics (LCIA Case No. 2022/1103)",
+          "filename": "final_award_centurion_textiles_v_global_fa.md",
+          "paragraph": 223,
+          "page": 32
+        },
+        {
+          "case": "Aurora Innovations v. Helios Aerospace (AAA-ICDR Case No. 01-22-0025-7890)",
+          "filename": "final_award_aurora_innovations_v_helios_ae.md",
+          "paragraph": 242,
+          "page": 35
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-interest-simple",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance awarded simple interest only? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "Neptune Constructions v. Valiant Wind Holdings (LCIA Case No. 2013/0561)",
+          "filename": "final_award_neptune_constructions_v_valian.md",
+          "paragraph": 185,
+          "page": 29
+        },
+        {
+          "case": "Polaris Reinsurance v. Zenith Risk Managers (ICC Case No. 24698/PLR)",
+          "filename": "dissenting_opinion_polaris_reinsurance_v_zenith_r.md",
+          "paragraph": 59,
+          "page": 11
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-costs-each_own",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance ordered each party to bear its own costs? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 15,
+        "max": 15
+      },
+      "cases": [
+        {
+          "case": "Orion Energy v. Kestrel Resources (AAA-ICDR Case No. 01-11-0001-2345)",
+          "filename": "final_award_orion_energy_v_kestrel_resourc.md",
+          "paragraph": 232,
+          "page": 32
+        },
+        {
+          "case": "Felix Manufacturing v. AquaTextiles (SIAC Case No. /2011/0456)",
+          "filename": "final_award_felix_manufacturing_v_aquatext.md",
+          "paragraph": 309,
+          "page": 44
+        },
+        {
+          "case": "Terra Nova JV v. Zenith Petrochem (ICC Case No. 21345/KX)",
+          "filename": "final_award_terra_nova_jv_v_zenith_petroch.md",
+          "paragraph": 229,
+          "page": 34
+        },
+        {
+          "case": "Altius Group v. Meridian Solar Ltd (UNCITRAL Case No. Case 2012/007)",
+          "filename": "final_award_altius_group_v_meridian_solar.md",
+          "paragraph": 217,
+          "page": 33
+        },
+        {
+          "case": "Neptune Constructions v. Valiant Wind Holdings (LCIA Case No. 2013/0561)",
+          "filename": "final_award_neptune_constructions_v_valian.md",
+          "paragraph": 196,
+          "page": 32
+        },
+        {
+          "case": "Cascade Pharma v. Helios Labs (ICC Case No. 22011/ABR)",
+          "filename": "final_award_cascade_pharma_v_helios_labs.md",
+          "paragraph": 209,
+          "page": 30
+        },
+        {
+          "case": "Crestwave Technologies v. Orion Maritime (SIAC Case No. /2015/0987)",
+          "filename": "final_award_crestwave_technologies_v_orion.md",
+          "paragraph": 102,
+          "page": 16
+        },
+        {
+          "case": "Atlas Shipping v. Oceana Freight Lines (AAA-ICDR Case No. 01-16-0006-7894)",
+          "filename": "final_award_atlas_shipping_v_oceana_freigh.md",
+          "paragraph": 331,
+          "page": 46
+        },
+        {
+          "case": "Greenfield Mining v. Delta Logistics (LCIA Case No. 2017/0912)",
+          "filename": "final_award_greenfield_mining_v_delta_logi.md",
+          "paragraph": 209,
+          "page": 29
+        },
+        {
+          "case": "Solaris Tech v. Vantage Power Ltd (AAA-ICDR Case No. 01-18-0011-3456)",
+          "filename": "final_award_solaris_tech_v_vantage_power_l.md",
+          "paragraph": 213,
+          "page": 35
+        },
+        {
+          "case": "Polaris Reinsurance v. Zenith Risk Managers (ICC Case No. 24698/PLR)",
+          "filename": "final_award_polaris_reinsurance_v_zenith_r.md",
+          "paragraph": 233,
+          "page": 34
+        },
+        {
+          "case": "Solaris Utilities v. Ridgeview Energy Partners (SIAC Case No. /2020/0028)",
+          "filename": "final_award_solaris_utilities_v_ridgeview.md",
+          "paragraph": 144,
+          "page": 23
+        },
+        {
+          "case": "NovaTech Holdings v. Apex Chemical Corp. (ICC Case No. 25312/NT)",
+          "filename": "award_jurisdiction_novatech_holdings_v_apex_chemi.md",
+          "paragraph": 106,
+          "page": 17
+        },
+        {
+          "case": "Centurion Textiles v. Global Fabrics (LCIA Case No. 2022/1103)",
+          "filename": "final_award_centurion_textiles_v_global_fa.md",
+          "paragraph": 230,
+          "page": 33
+        },
+        {
+          "case": "Aurora Innovations v. Helios Aerospace (AAA-ICDR Case No. 01-22-0025-7890)",
+          "filename": "final_award_aurora_innovations_v_helios_ae.md",
+          "paragraph": 255,
+          "page": 37
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-dcf-accepted",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance accepted a DCF valuation for lost profits? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 5,
+        "max": 7
+      },
+      "cases": [
+        {
+          "case": "Altius Group v. Meridian Solar Ltd (UNCITRAL Case No. Case 2012/007)",
+          "filename": "final_award_altius_group_v_meridian_solar.md",
+          "paragraph": 111,
+          "page": 17
+        },
+        {
+          "case": "Greenfield Mining v. Delta Logistics (LCIA Case No. 2017/0912)",
+          "filename": "final_award_greenfield_mining_v_delta_logi.md",
+          "paragraph": 175,
+          "page": 25
+        },
+        {
+          "case": "Solaris Tech v. Vantage Power Ltd (AAA-ICDR Case No. 01-18-0011-3456)",
+          "filename": "final_award_solaris_tech_v_vantage_power_l.md",
+          "paragraph": 110,
+          "page": 19
+        },
+        {
+          "case": "Solaris Utilities v. Ridgeview Energy Partners (SIAC Case No. /2020/0028)",
+          "filename": "final_award_solaris_utilities_v_ridgeview.md",
+          "paragraph": 104,
+          "page": 17
+        },
+        {
+          "case": "Aurora Innovations v. Helios Aerospace (AAA-ICDR Case No. 01-22-0025-7890)",
+          "filename": "final_award_aurora_innovations_v_helios_ae.md",
+          "paragraph": 117,
+          "page": 17
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-force_majeure-accepted",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance accepted a force majeure / hardship defence? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 5
+      },
+      "cases": [
+        {
+          "case": "Cascade Pharma v. Helios Labs (ICC Case No. 22011/ABR)",
+          "filename": "final_award_cascade_pharma_v_helios_labs.md",
+          "paragraph": 156,
+          "page": 22
+        },
+        {
+          "case": "Solaris Utilities v. Ridgeview Energy Partners (SIAC Case No. /2020/0028)",
+          "filename": "final_award_solaris_utilities_v_ridgeview.md",
+          "paragraph": 94,
+          "page": 15
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-force_majeure-rejected",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance rejected a force majeure / hardship defence? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 6
+      },
+      "cases": [
+        {
+          "case": "Neptune Constructions v. Valiant Wind Holdings (LCIA Case No. 2013/0561)",
+          "filename": "final_award_neptune_constructions_v_valian.md",
+          "paragraph": 33,
+          "page": 6
+        },
+        {
+          "case": "Crestwave Technologies v. Orion Maritime (SIAC Case No. /2015/0987)",
+          "filename": "final_award_crestwave_technologies_v_orion.md",
+          "paragraph": 86,
+          "page": 13
+        },
+        {
+          "case": "Aurora Innovations v. Helios Aerospace (AAA-ICDR Case No. 01-22-0025-7890)",
+          "filename": "final_award_aurora_innovations_v_helios_ae.md",
+          "paragraph": 103,
+          "page": 15
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-limitation-not_time_barred",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance rejected a limitation / time-bar defence? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Orion Energy v. Kestrel Resources (AAA-ICDR Case No. 01-11-0001-2345)",
+          "filename": "final_award_orion_energy_v_kestrel_resourc.md",
+          "paragraph": 151,
+          "page": 21
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-adverse_inference-drawn",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance drew an adverse inference from non-production? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "Neptune Constructions v. Valiant Wind Holdings (LCIA Case No. 2013/0561)",
+          "filename": "final_award_neptune_constructions_v_valian.md",
+          "paragraph": 132,
+          "page": 21
+        },
+        {
+          "case": "Polaris Reinsurance v. Zenith Risk Managers (ICC Case No. 24698/PLR)",
+          "filename": "final_award_polaris_reinsurance_v_zenith_r.md",
+          "paragraph": 63,
+          "page": 11
+        },
+        {
+          "case": "Centurion Textiles v. Global Fabrics (LCIA Case No. 2022/1103)",
+          "filename": "dissenting_opinion_centurion_textiles_v_global_fa.md",
+          "paragraph": 20,
+          "page": 5
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-adverse_inference-declined",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance declined to draw an adverse inference? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "Felix Manufacturing v. AquaTextiles (SIAC Case No. /2011/0456)",
+          "filename": "final_award_felix_manufacturing_v_aquatext.md",
+          "paragraph": 64,
+          "page": 9
+        },
+        {
+          "case": "Terra Nova JV v. Zenith Petrochem (ICC Case No. 21345/KX)",
+          "filename": "final_award_terra_nova_jv_v_zenith_petroch.md",
+          "paragraph": 153,
+          "page": 24
+        },
+        {
+          "case": "Atlas Shipping v. Oceana Freight Lines (AAA-ICDR Case No. 01-16-0006-7894)",
+          "filename": "final_award_atlas_shipping_v_oceana_freigh.md",
+          "paragraph": 210,
+          "page": 31
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-non_signatory-refused",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance refused to extend the arbitration agreement to a non-signatory? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 7
+      },
+      "cases": [
+        {
+          "case": "Orion Energy v. Kestrel Resources (AAA-ICDR Case No. 01-11-0001-2345)",
+          "filename": "final_award_orion_energy_v_kestrel_resourc.md",
+          "paragraph": 161,
+          "page": 22
+        },
+        {
+          "case": "NovaTech Holdings v. Apex Chemical Corp. (ICC Case No. 25312/NT)",
+          "filename": "award_jurisdiction_novatech_holdings_v_apex_chemi.md",
+          "paragraph": 51,
+          "page": 8
+        },
+        {
+          "case": "Centurion Textiles v. Global Fabrics (LCIA Case No. 2022/1103)",
+          "filename": "partial_award_jurisdiction_centurion_textiles_v_global_fa.md",
+          "paragraph": 55,
+          "page": 10
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-jurisdiction_objection-dismissed",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance dismissed a jurisdictional objection? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Crestwave Technologies v. Orion Maritime (SIAC Case No. /2015/0987)",
+          "filename": "partial_award_jurisdiction_crestwave_technologies_v_orion.md",
+          "paragraph": 39,
+          "page": 8
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-doc_production-broad",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance ordered broad document production? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "Orion Energy v. Kestrel Resources (AAA-ICDR Case No. 01-11-0001-2345)",
+          "filename": "po2_orion_energy_v_kestrel_resourc.md",
+          "paragraph": 35,
+          "page": 6
+        },
+        {
+          "case": "Brilliant Media v. Nimbus Publishing (ICC Case No. 23489/YJ)",
+          "filename": "po3_brilliant_media_v_nimbus_publi.md",
+          "paragraph": 36,
+          "page": 6
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-doc_production-narrow",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance applied a narrow standard and rejected broad document requests? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "Greenfield Mining v. Delta Logistics (LCIA Case No. 2017/0912)",
+          "filename": "po2_greenfield_mining_v_delta_logi.md",
+          "paragraph": 51,
+          "page": 9
+        },
+        {
+          "case": "Centurion Textiles v. Global Fabrics (LCIA Case No. 2022/1103)",
+          "filename": "po2_centurion_textiles_v_global_fa.md",
+          "paragraph": 5,
+          "page": 1
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-bifurcation-refused",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance refused bifurcation? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Neptune Constructions v. Valiant Wind Holdings (LCIA Case No. 2013/0561)",
+          "filename": "po2_neptune_constructions_v_valian.md",
+          "paragraph": 30,
+          "page": 5
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-security_for_costs-ordered",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance ordered security for costs? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "Neptune Constructions v. Valiant Wind Holdings (LCIA Case No. 2013/0561)",
+          "filename": "po3_neptune_constructions_v_valian.md",
+          "paragraph": 14,
+          "page": 3
+        },
+        {
+          "case": "Atlas Shipping v. Oceana Freight Lines (AAA-ICDR Case No. 01-16-0006-7894)",
+          "filename": "po2_atlas_shipping_v_oceana_freigh.md",
+          "paragraph": 28,
+          "page": 5
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-security_for_costs-refused",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance refused security for costs? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 4
+      },
+      "cases": [
+        {
+          "case": "Terra Nova JV v. Zenith Petrochem (ICC Case No. 21345/KX)",
+          "filename": "po2_terra_nova_jv_v_zenith_petroch.md",
+          "paragraph": 14,
+          "page": 2
+        },
+        {
+          "case": "Greenfield Mining v. Delta Logistics (LCIA Case No. 2017/0912)",
+          "filename": "po3_greenfield_mining_v_delta_logi.md",
+          "paragraph": 40,
+          "page": 8
+        },
+        {
+          "case": "Solaris Utilities v. Ridgeview Energy Partners (SIAC Case No. /2020/0028)",
+          "filename": "po2_solaris_utilities_v_ridgeview.md",
+          "paragraph": 50,
+          "page": 9
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-tpf_disclosure-ordered",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance ordered disclosure of third-party funding? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "Crestwave Technologies v. Orion Maritime (SIAC Case No. /2015/0987)",
+          "filename": "po2_crestwave_technologies_v_orion.md",
+          "paragraph": 46,
+          "page": 8
+        },
+        {
+          "case": "Solaris Tech v. Vantage Power Ltd (AAA-ICDR Case No. 01-18-0011-3456)",
+          "filename": "po2_solaris_tech_v_vantage_power_l.md",
+          "paragraph": 23,
+          "page": 5
+        },
+        {
+          "case": "Polaris Reinsurance v. Zenith Risk Managers (ICC Case No. 24698/PLR)",
+          "filename": "po2_polaris_reinsurance_v_zenith_r.md",
+          "paragraph": 41,
+          "page": 8
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-interim_measures-granted",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance granted interim measures? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "Brilliant Media v. Nimbus Publishing (ICC Case No. 23489/YJ)",
+          "filename": "po2_brilliant_media_v_nimbus_publi.md",
+          "paragraph": 25,
+          "page": 5
+        },
+        {
+          "case": "Solaris Utilities v. Ridgeview Energy Partners (SIAC Case No. /2020/0028)",
+          "filename": "po3_solaris_utilities_v_ridgeview.md",
+          "paragraph": 13,
+          "page": 3
+        }
+      ]
+    },
+    {
+      "question_id": "arb_1-interim_measures-refused",
+      "arbitrator_id": "arb_1",
+      "arbitrator_name": "Prof. Eleanor M. Vance",
+      "question": "In how many cases has Prof. Eleanor M. Vance refused interim measures? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Solaris Tech v. Vantage Power Ltd (AAA-ICDR Case No. 01-18-0011-3456)",
+          "filename": "po3_solaris_tech_v_vantage_power_l.md",
+          "paragraph": 12,
+          "page": 3
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-interest-compound",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) awarded compound interest? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "Skyline Holdings v. Dominion Steel (Bay Area Arbitration Panel (BAAP) Case No. BAAP-13-033)",
+          "filename": "final_award_skyline_holdings_v_dominion_st.md",
+          "paragraph": 131,
+          "page": 20
+        },
+        {
+          "case": "Summit Analytics v. Orion Data (Pacific Arbitration Center (PAC) Case No. PAC-2017-090)",
+          "filename": "final_award_summit_analytics_v_orion_data.md",
+          "paragraph": 66,
+          "page": 11
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-interest-simple",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) awarded simple interest only? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 5,
+        "max": 5
+      },
+      "cases": [
+        {
+          "case": "Greenfield Energy v. Helios Renewables (California Arbitration Center (CAC) Case No. CAC-12-102)",
+          "filename": "final_award_greenfield_energy_v_helios_ren.md",
+          "paragraph": 228,
+          "page": 31
+        },
+        {
+          "case": "Novara Systems v. Lumina Optics (San Francisco Arbitration Forum (SFAF) Case No. SFAF-2014-078)",
+          "filename": "final_award_novara_systems_v_lumina_optics.md",
+          "paragraph": 113,
+          "page": 21
+        },
+        {
+          "case": "Atlas Logistics v. Meridian Freight (Pacific Arbitration Center (PAC) Case No. PAC-2015-101)",
+          "filename": "final_award_atlas_logistics_v_meridian_fre.md",
+          "paragraph": 166,
+          "page": 25
+        },
+        {
+          "case": "Venture Nexus v. Coral Innovations (Bay Area Arbitration Panel (BAAP) Case No. BAAP-16-049)",
+          "filename": "final_award_venture_nexus_v_coral_innovati.md",
+          "paragraph": 171,
+          "page": 25
+        },
+        {
+          "case": "Edgewater Technologies v. Celestia Networks (Bay Area Arbitration Panel (BAAP) Case No. BAAP-20-011)",
+          "filename": "final_award_edgewater_technologies_v_celes.md",
+          "paragraph": 161,
+          "page": 24
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-costs-follow_event",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) applied 'costs follow the event' (loser pays)? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 4,
+        "max": 4
+      },
+      "cases": [
+        {
+          "case": "Astra Solutions v. VeroTech (Northern Arbitration Chamber (NAC) Case No. NAC-11-007)",
+          "filename": "final_award_astra_solutions_v_verotech.md",
+          "paragraph": 119,
+          "page": 19
+        },
+        {
+          "case": "Magnetar Systems v. Argus Security (Northern Arbitration Chamber (NAC) Case No. NAC-17-055)",
+          "filename": "award_jurisdiction_magnetar_systems_v_argus_secur.md",
+          "paragraph": 129,
+          "page": 20
+        },
+        {
+          "case": "Summit Analytics v. Orion Data (Pacific Arbitration Center (PAC) Case No. PAC-2017-090)",
+          "filename": "final_award_summit_analytics_v_orion_data.md",
+          "paragraph": 67,
+          "page": 11
+        },
+        {
+          "case": "Edgewater Technologies v. Celestia Networks (Bay Area Arbitration Panel (BAAP) Case No. BAAP-20-011)",
+          "filename": "final_award_edgewater_technologies_v_celes.md",
+          "paragraph": 188,
+          "page": 29
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-costs-each_own",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) ordered each party to bear its own costs? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 11,
+        "max": 11
+      },
+      "cases": [
+        {
+          "case": "Zenith Media v. Clearview Broadcast (West Coast Arbitration Institute (WCAI) Case No. WCAI-09-023)",
+          "filename": "final_award_zenith_media_v_clearview_broad.md",
+          "paragraph": 225,
+          "page": 34
+        },
+        {
+          "case": "Greenfield Energy v. Helios Renewables (California Arbitration Center (CAC) Case No. CAC-12-102)",
+          "filename": "final_award_greenfield_energy_v_helios_ren.md",
+          "paragraph": 242,
+          "page": 33
+        },
+        {
+          "case": "Skyline Holdings v. Dominion Steel (Bay Area Arbitration Panel (BAAP) Case No. BAAP-13-033)",
+          "filename": "final_award_skyline_holdings_v_dominion_st.md",
+          "paragraph": 150,
+          "page": 22
+        },
+        {
+          "case": "Equinox Pharma v. TNC Laboratories (West Coast Arbitration Institute (WCAI) Case No. WCAI-14-015)",
+          "filename": "final_award_equinox_pharma_v_tnc_laborator.md",
+          "paragraph": 319,
+          "page": 45
+        },
+        {
+          "case": "Novara Systems v. Lumina Optics (San Francisco Arbitration Forum (SFAF) Case No. SFAF-2014-078)",
+          "filename": "final_award_novara_systems_v_lumina_optics.md",
+          "paragraph": 152,
+          "page": 26
+        },
+        {
+          "case": "Atlas Logistics v. Meridian Freight (Pacific Arbitration Center (PAC) Case No. PAC-2015-101)",
+          "filename": "final_award_atlas_logistics_v_meridian_fre.md",
+          "paragraph": 182,
+          "page": 27
+        },
+        {
+          "case": "Venture Nexus v. Coral Innovations (Bay Area Arbitration Panel (BAAP) Case No. BAAP-16-049)",
+          "filename": "final_award_venture_nexus_v_coral_innovati.md",
+          "paragraph": 184,
+          "page": 27
+        },
+        {
+          "case": "Veritas Bio v. Helix Pharma (West Coast Arbitration Institute (WCAI) Case No. WCAI-18-042)",
+          "filename": "final_award_veritas_bio_v_helix_pharma.md",
+          "paragraph": 239,
+          "page": 34
+        },
+        {
+          "case": "Redwood Media v. Axiom Studios (California Arbitration Center (CAC) Case No. CAC-19-066)",
+          "filename": "final_award_redwood_media_v_axiom_studios.md",
+          "paragraph": 245,
+          "page": 35
+        },
+        {
+          "case": "IronWorks Corp. v. Pacific Fabrication (Pacific Arbitration Center (PAC) Case No. PAC-2021-115)",
+          "filename": "final_award_ironworks_corp_v_pacific_fabri.md",
+          "paragraph": 313,
+          "page": 44
+        },
+        {
+          "case": "Stratus Innovations v. Quantum Systems (Northern Arbitration Chamber (NAC) Case No. NAC-22-090)",
+          "filename": "final_award_stratus_innovations_v_quantum.md",
+          "paragraph": 380,
+          "page": 53
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-dcf-accepted",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) accepted a DCF valuation for lost profits? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 4
+      },
+      "cases": [
+        {
+          "case": "Venture Nexus v. Coral Innovations (Bay Area Arbitration Panel (BAAP) Case No. BAAP-16-049)",
+          "filename": "final_award_venture_nexus_v_coral_innovati.md",
+          "paragraph": 134,
+          "page": 20
+        },
+        {
+          "case": "Summit Analytics v. Orion Data (Pacific Arbitration Center (PAC) Case No. PAC-2017-090)",
+          "filename": "final_award_summit_analytics_v_orion_data.md",
+          "paragraph": 68,
+          "page": 12
+        },
+        {
+          "case": "Veritas Bio v. Helix Pharma (West Coast Arbitration Institute (WCAI) Case No. WCAI-18-042)",
+          "filename": "final_award_veritas_bio_v_helix_pharma.md",
+          "paragraph": 206,
+          "page": 29
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-dcf-rejected",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) rejected DCF as too speculative? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "Edgewater Technologies v. Celestia Networks (Bay Area Arbitration Panel (BAAP) Case No. BAAP-20-011)",
+          "filename": "final_award_edgewater_technologies_v_celes.md",
+          "paragraph": 142,
+          "page": 21
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-force_majeure-accepted",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) accepted a force majeure / hardship defence? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 6
+      },
+      "cases": [
+        {
+          "case": "Skyline Holdings v. Dominion Steel (Bay Area Arbitration Panel (BAAP) Case No. BAAP-13-033)",
+          "filename": "final_award_skyline_holdings_v_dominion_st.md",
+          "paragraph": 101,
+          "page": 15
+        },
+        {
+          "case": "Equinox Pharma v. TNC Laboratories (West Coast Arbitration Institute (WCAI) Case No. WCAI-14-015)",
+          "filename": "final_award_equinox_pharma_v_tnc_laborator.md",
+          "paragraph": 92,
+          "page": 14
+        },
+        {
+          "case": "Atlas Logistics v. Meridian Freight (Pacific Arbitration Center (PAC) Case No. PAC-2015-101)",
+          "filename": "final_award_atlas_logistics_v_meridian_fre.md",
+          "paragraph": 108,
+          "page": 17
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-force_majeure-rejected",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) rejected a force majeure / hardship defence? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 4
+      },
+      "cases": [
+        {
+          "case": "Novara Systems v. Lumina Optics (San Francisco Arbitration Forum (SFAF) Case No. SFAF-2014-078)",
+          "filename": "final_award_novara_systems_v_lumina_optics.md",
+          "paragraph": 46,
+          "page": 9
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-limitation-time_barred",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) held claims (in whole or part) time-barred? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "Zenith Media v. Clearview Broadcast (West Coast Arbitration Institute (WCAI) Case No. WCAI-09-023)",
+          "filename": "final_award_zenith_media_v_clearview_broad.md",
+          "paragraph": 73,
+          "page": 12
+        },
+        {
+          "case": "Astra Solutions v. VeroTech (Northern Arbitration Chamber (NAC) Case No. NAC-11-007)",
+          "filename": "final_award_astra_solutions_v_verotech.md",
+          "paragraph": 101,
+          "page": 16
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-limitation-not_time_barred",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) rejected a limitation / time-bar defence? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "Greenfield Energy v. Helios Renewables (California Arbitration Center (CAC) Case No. CAC-12-102)",
+          "filename": "final_award_greenfield_energy_v_helios_ren.md",
+          "paragraph": 201,
+          "page": 28
+        },
+        {
+          "case": "Atlas Logistics v. Meridian Freight (Pacific Arbitration Center (PAC) Case No. PAC-2015-101)",
+          "filename": "final_award_atlas_logistics_v_meridian_fre.md",
+          "paragraph": 132,
+          "page": 21
+        },
+        {
+          "case": "IronWorks Corp. v. Pacific Fabrication (Pacific Arbitration Center (PAC) Case No. PAC-2021-115)",
+          "filename": "final_award_ironworks_corp_v_pacific_fabri.md",
+          "paragraph": 192,
+          "page": 29
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-adverse_inference-drawn",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) drew an adverse inference from non-production? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Novara Systems v. Lumina Optics (San Francisco Arbitration Forum (SFAF) Case No. SFAF-2014-078)",
+          "filename": "dissenting_opinion_novara_systems_v_lumina_optics.md",
+          "paragraph": 11,
+          "page": 3
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-adverse_inference-declined",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) declined to draw an adverse inference? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "Redwood Media v. Axiom Studios (California Arbitration Center (CAC) Case No. CAC-19-066)",
+          "filename": "final_award_redwood_media_v_axiom_studios.md",
+          "paragraph": 195,
+          "page": 28
+        },
+        {
+          "case": "Edgewater Technologies v. Celestia Networks (Bay Area Arbitration Panel (BAAP) Case No. BAAP-20-011)",
+          "filename": "final_award_edgewater_technologies_v_celes.md",
+          "paragraph": 76,
+          "page": 12
+        },
+        {
+          "case": "Stratus Innovations v. Quantum Systems (Northern Arbitration Chamber (NAC) Case No. NAC-22-090)",
+          "filename": "dissenting_opinion_stratus_innovations_v_quantum.md",
+          "paragraph": 52,
+          "page": 10
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-non_signatory-extended",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) extended the arbitration agreement to a non-signatory? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 12
+      },
+      "cases": [
+        {
+          "case": "Skyline Holdings v. Dominion Steel (Bay Area Arbitration Panel (BAAP) Case No. BAAP-13-033)",
+          "filename": "partial_award_jurisdiction_skyline_holdings_v_dominion_st.md",
+          "paragraph": 35,
+          "page": 6
+        },
+        {
+          "case": "Venture Nexus v. Coral Innovations (Bay Area Arbitration Panel (BAAP) Case No. BAAP-16-049)",
+          "filename": "partial_award_jurisdiction_venture_nexus_v_coral_innovati.md",
+          "paragraph": 34,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-non_signatory-refused",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) refused to extend the arbitration agreement to a non-signatory? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 11
+      },
+      "cases": [
+        {
+          "case": "Magnetar Systems v. Argus Security (Northern Arbitration Chamber (NAC) Case No. NAC-17-055)",
+          "filename": "award_jurisdiction_magnetar_systems_v_argus_secur.md",
+          "paragraph": 81,
+          "page": 14
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-jurisdiction_objection-dismissed",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) dismissed a jurisdictional objection? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "Equinox Pharma v. TNC Laboratories (West Coast Arbitration Institute (WCAI) Case No. WCAI-14-015)",
+          "filename": "final_award_equinox_pharma_v_tnc_laborator.md",
+          "paragraph": 95,
+          "page": 14
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-doc_production-broad",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) ordered broad document production? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Novara Systems v. Lumina Optics (San Francisco Arbitration Forum (SFAF) Case No. SFAF-2014-078)",
+          "filename": "po2_novara_systems_v_lumina_optics.md",
+          "paragraph": 27,
+          "page": 6
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-bifurcation-granted",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) granted bifurcation? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Astra Solutions v. VeroTech (Northern Arbitration Chamber (NAC) Case No. NAC-11-007)",
+          "filename": "po2_astra_solutions_v_verotech.md",
+          "paragraph": 8,
+          "page": 2
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-security_for_costs-ordered",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) ordered security for costs? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "Novara Systems v. Lumina Optics (San Francisco Arbitration Forum (SFAF) Case No. SFAF-2014-078)",
+          "filename": "po3_novara_systems_v_lumina_optics.md",
+          "paragraph": 42,
+          "page": 8
+        },
+        {
+          "case": "Edgewater Technologies v. Celestia Networks (Bay Area Arbitration Panel (BAAP) Case No. BAAP-20-011)",
+          "filename": "po2_edgewater_technologies_v_celes.md",
+          "paragraph": 46,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-security_for_costs-refused",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) refused security for costs? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Polaris Tech v. Nebula Soft (Pacific Arbitration Center (PAC) Case No. PAC-2010-045)",
+          "filename": "po2_polaris_tech_v_nebula_soft.md",
+          "paragraph": 26,
+          "page": 3
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-tpf_disclosure-ordered",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) ordered disclosure of third-party funding? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "Venture Nexus v. Coral Innovations (Bay Area Arbitration Panel (BAAP) Case No. BAAP-16-049)",
+          "filename": "po2_venture_nexus_v_coral_innovati.md",
+          "paragraph": 23,
+          "page": 5
+        },
+        {
+          "case": "Summit Analytics v. Orion Data (Pacific Arbitration Center (PAC) Case No. PAC-2017-090)",
+          "filename": "po2_summit_analytics_v_orion_data.md",
+          "paragraph": 18,
+          "page": 4
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-interim_measures-granted",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) granted interim measures? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Redwood Media v. Axiom Studios (California Arbitration Center (CAC) Case No. CAC-19-066)",
+          "filename": "po2_redwood_media_v_axiom_studios.md",
+          "paragraph": 29,
+          "page": 6
+        }
+      ]
+    },
+    {
+      "question_id": "arb_2-interim_measures-refused",
+      "arbitrator_id": "arb_2",
+      "arbitrator_name": "Hon. Michael A. Torres (Ret.)",
+      "question": "In how many cases has Hon. Michael A. Torres (Ret.) refused interim measures? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 4,
+        "max": 4
+      },
+      "cases": [
+        {
+          "case": "Polaris Tech v. Nebula Soft (Pacific Arbitration Center (PAC) Case No. PAC-2010-045)",
+          "filename": "po3_polaris_tech_v_nebula_soft.md",
+          "paragraph": 14,
+          "page": 3
+        },
+        {
+          "case": "Astra Solutions v. VeroTech (Northern Arbitration Chamber (NAC) Case No. NAC-11-007)",
+          "filename": "po3_astra_solutions_v_verotech.md",
+          "paragraph": 36,
+          "page": 7
+        },
+        {
+          "case": "Skyline Holdings v. Dominion Steel (Bay Area Arbitration Panel (BAAP) Case No. BAAP-13-033)",
+          "filename": "po2_skyline_holdings_v_dominion_st.md",
+          "paragraph": 30,
+          "page": 8
+        },
+        {
+          "case": "IronWorks Corp. v. Pacific Fabrication (Pacific Arbitration Center (PAC) Case No. PAC-2021-115)",
+          "filename": "po2_ironworks_corp_v_pacific_fabri.md",
+          "paragraph": 39,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-interest-compound",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo awarded compound interest? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 7,
+        "max": 7
+      },
+      "cases": [
+        {
+          "case": "TransGlobal Energy v. Republic of Zaara (CRCICA Case No. 2011/03)",
+          "filename": "final_award_transglobal_energy_v_republic.md",
+          "paragraph": 228,
+          "page": 32
+        },
+        {
+          "case": "Kensa Mining v. Republic of Faru (LCA Case No. 2012/07)",
+          "filename": "final_award_kensa_mining_v_republic_of_far.md",
+          "paragraph": 214,
+          "page": 34
+        },
+        {
+          "case": "NovaGas v. Republic of Kalahari (LCIA Case No. 2015/22)",
+          "filename": "final_award_novagas_v_republic_of_kalahari.md",
+          "paragraph": 154,
+          "page": 25
+        },
+        {
+          "case": "PanAfrican Minerals v. Republic of Sumbawa (CRCICA Case No. 2016/09)",
+          "filename": "final_award_panafrican_minerals_v_republic.md",
+          "paragraph": 140,
+          "page": 23
+        },
+        {
+          "case": "HelioPower v. Republic of Kotia (ICC Case No. 25431/2017)",
+          "filename": "final_award_heliopower_v_republic_of_kotia.md",
+          "paragraph": 155,
+          "page": 24
+        },
+        {
+          "case": "Eko Infrastructure v. Republic of N’dari (CRCICA Case No. 2020/11)",
+          "filename": "final_award_eko_infrastructure_v_republic.md",
+          "paragraph": 186,
+          "page": 26
+        },
+        {
+          "case": "Ametis Consulting v. Republic of Baroda (ICC Case No. 28155/2021)",
+          "filename": "dissenting_opinion_ametis_consulting_v_republic_o.md",
+          "paragraph": 50,
+          "page": 11
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-interest-simple",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo awarded simple interest only? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 7,
+        "max": 7
+      },
+      "cases": [
+        {
+          "case": "LusoTech v. Angolan Infrastructure Authority (ICSID Case No. ARB/13/04)",
+          "filename": "final_award_lusotech_v_angolan_infrastruct.md",
+          "paragraph": 183,
+          "page": 25
+        },
+        {
+          "case": "ArcoBuild v. Emirate of Shamal (ICC Case No. 24288/2016)",
+          "filename": "final_award_arcobuild_v_emirate_of_shamal.md",
+          "paragraph": 153,
+          "page": 23
+        },
+        {
+          "case": "Metallon Corp v. Republic of Aloria (LCA Case No. 2018/12)",
+          "filename": "final_award_metallon_corp_v_republic_of_al.md",
+          "paragraph": 140,
+          "page": 23
+        },
+        {
+          "case": "Lusoma Energy v. Republic of Mavuto (ICC Case No. 26742/2019)",
+          "filename": "final_award_lusoma_energy_v_republic_of_ma.md",
+          "paragraph": 112,
+          "page": 17
+        },
+        {
+          "case": "Solaris Power v. Republic of Gambesi (LCA Case No. 2020/08)",
+          "filename": "final_award_solaris_power_v_republic_of_ga.md",
+          "paragraph": 207,
+          "page": 30
+        },
+        {
+          "case": "Ivory Energy v. Republic of Komba (CRCICA Case No. 2022/14)",
+          "filename": "final_award_ivory_energy_v_republic_of_kom.md",
+          "paragraph": 179,
+          "page": 26
+        },
+        {
+          "case": "Nile Infrastructure v. Republic of Zambu (ICC Case No. 29801/2023)",
+          "filename": "final_award_nile_infrastructure_v_republic.md",
+          "paragraph": 236,
+          "page": 36
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-costs-follow_event",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo applied 'costs follow the event' (loser pays)? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Eko Infrastructure v. Republic of N’dari (CRCICA Case No. 2020/11)",
+          "filename": "final_award_eko_infrastructure_v_republic.md",
+          "paragraph": 225,
+          "page": 31
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-costs-each_own",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo ordered each party to bear its own costs? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 14,
+        "max": 14
+      },
+      "cases": [
+        {
+          "case": "TransGlobal Energy v. Republic of Zaara (CRCICA Case No. 2011/03)",
+          "filename": "final_award_transglobal_energy_v_republic.md",
+          "paragraph": 231,
+          "page": 32
+        },
+        {
+          "case": "Kensa Mining v. Republic of Faru (LCA Case No. 2012/07)",
+          "filename": "final_award_kensa_mining_v_republic_of_far.md",
+          "paragraph": 221,
+          "page": 35
+        },
+        {
+          "case": "LusoTech v. Angolan Infrastructure Authority (ICSID Case No. ARB/13/04)",
+          "filename": "final_award_lusotech_v_angolan_infrastruct.md",
+          "paragraph": 200,
+          "page": 28
+        },
+        {
+          "case": "NovaGas v. Republic of Kalahari (LCIA Case No. 2015/22)",
+          "filename": "final_award_novagas_v_republic_of_kalahari.md",
+          "paragraph": 197,
+          "page": 31
+        },
+        {
+          "case": "ArcoBuild v. Emirate of Shamal (ICC Case No. 24288/2016)",
+          "filename": "final_award_arcobuild_v_emirate_of_shamal.md",
+          "paragraph": 168,
+          "page": 25
+        },
+        {
+          "case": "PanAfrican Minerals v. Republic of Sumbawa (CRCICA Case No. 2016/09)",
+          "filename": "final_award_panafrican_minerals_v_republic.md",
+          "paragraph": 149,
+          "page": 24
+        },
+        {
+          "case": "HelioPower v. Republic of Kotia (ICC Case No. 25431/2017)",
+          "filename": "final_award_heliopower_v_republic_of_kotia.md",
+          "paragraph": 161,
+          "page": 25
+        },
+        {
+          "case": "Metallon Corp v. Republic of Aloria (LCA Case No. 2018/12)",
+          "filename": "final_award_metallon_corp_v_republic_of_al.md",
+          "paragraph": 154,
+          "page": 25
+        },
+        {
+          "case": "Lusoma Energy v. Republic of Mavuto (ICC Case No. 26742/2019)",
+          "filename": "final_award_lusoma_energy_v_republic_of_ma.md",
+          "paragraph": 158,
+          "page": 23
+        },
+        {
+          "case": "Solaris Power v. Republic of Gambesi (LCA Case No. 2020/08)",
+          "filename": "final_award_solaris_power_v_republic_of_ga.md",
+          "paragraph": 254,
+          "page": 38
+        },
+        {
+          "case": "Ametis Consulting v. Republic of Baroda (ICC Case No. 28155/2021)",
+          "filename": "final_award_ametis_consulting_v_republic_o.md",
+          "paragraph": 274,
+          "page": 38
+        },
+        {
+          "case": "Ivory Energy v. Republic of Komba (CRCICA Case No. 2022/14)",
+          "filename": "final_award_ivory_energy_v_republic_of_kom.md",
+          "paragraph": 195,
+          "page": 28
+        },
+        {
+          "case": "Nile Infrastructure v. Republic of Zambu (ICC Case No. 29801/2023)",
+          "filename": "final_award_nile_infrastructure_v_republic.md",
+          "paragraph": 244,
+          "page": 37
+        },
+        {
+          "case": "Oceanic Logistics v. Republic of Tarim (LCA Case No. 2024/05)",
+          "filename": "award_jurisdiction_oceanic_logistics_v_republic_o.md",
+          "paragraph": 99,
+          "page": 16
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-dcf-accepted",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo accepted a DCF valuation for lost profits? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "Kensa Mining v. Republic of Faru (LCA Case No. 2012/07)",
+          "filename": "final_award_kensa_mining_v_republic_of_far.md",
+          "paragraph": 175,
+          "page": 27
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-dcf-rejected",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo rejected DCF as too speculative? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "TransGlobal Energy v. Republic of Zaara (CRCICA Case No. 2011/03)",
+          "filename": "final_award_transglobal_energy_v_republic.md",
+          "paragraph": 165,
+          "page": 22
+        },
+        {
+          "case": "Lusoma Energy v. Republic of Mavuto (ICC Case No. 26742/2019)",
+          "filename": "final_award_lusoma_energy_v_republic_of_ma.md",
+          "paragraph": 108,
+          "page": 17
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-force_majeure-accepted",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo accepted a force majeure / hardship defence? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 5,
+        "max": 9
+      },
+      "cases": [
+        {
+          "case": "LusoTech v. Angolan Infrastructure Authority (ICSID Case No. ARB/13/04)",
+          "filename": "final_award_lusotech_v_angolan_infrastruct.md",
+          "paragraph": 213,
+          "page": 30
+        },
+        {
+          "case": "NovaGas v. Republic of Kalahari (LCIA Case No. 2015/22)",
+          "filename": "final_award_novagas_v_republic_of_kalahari.md",
+          "paragraph": 107,
+          "page": 18
+        },
+        {
+          "case": "ArcoBuild v. Emirate of Shamal (ICC Case No. 24288/2016)",
+          "filename": "final_award_arcobuild_v_emirate_of_shamal.md",
+          "paragraph": 123,
+          "page": 18
+        },
+        {
+          "case": "Eko Infrastructure v. Republic of N’dari (CRCICA Case No. 2020/11)",
+          "filename": "final_award_eko_infrastructure_v_republic.md",
+          "paragraph": 125,
+          "page": 18
+        },
+        {
+          "case": "Solaris Power v. Republic of Gambesi (LCA Case No. 2020/08)",
+          "filename": "final_award_solaris_power_v_republic_of_ga.md",
+          "paragraph": 115,
+          "page": 18
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-force_majeure-rejected",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo rejected a force majeure / hardship defence? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 5
+      },
+      "cases": [
+        {
+          "case": "HelioPower v. Republic of Kotia (ICC Case No. 25431/2017)",
+          "filename": "final_award_heliopower_v_republic_of_kotia.md",
+          "paragraph": 120,
+          "page": 20
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-limitation-time_barred",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo held claims (in whole or part) time-barred? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "Lusoma Energy v. Republic of Mavuto (ICC Case No. 26742/2019)",
+          "filename": "final_award_lusoma_energy_v_republic_of_ma.md",
+          "paragraph": 110,
+          "page": 17
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-limitation-not_time_barred",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo rejected a limitation / time-bar defence? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "NovaGas v. Republic of Kalahari (LCIA Case No. 2015/22)",
+          "filename": "final_award_novagas_v_republic_of_kalahari.md",
+          "paragraph": 122,
+          "page": 21
+        },
+        {
+          "case": "Ivory Energy v. Republic of Komba (CRCICA Case No. 2022/14)",
+          "filename": "dissenting_opinion_ivory_energy_v_republic_of_kom.md",
+          "paragraph": 21,
+          "page": 5
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-adverse_inference-declined",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo declined to draw an adverse inference? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 7,
+        "max": 8
+      },
+      "cases": [
+        {
+          "case": "TransGlobal Energy v. Republic of Zaara (CRCICA Case No. 2011/03)",
+          "filename": "final_award_transglobal_energy_v_republic.md",
+          "paragraph": 397,
+          "page": 55
+        },
+        {
+          "case": "Kensa Mining v. Republic of Faru (LCA Case No. 2012/07)",
+          "filename": "final_award_kensa_mining_v_republic_of_far.md",
+          "paragraph": 185,
+          "page": 30
+        },
+        {
+          "case": "LusoTech v. Angolan Infrastructure Authority (ICSID Case No. ARB/13/04)",
+          "filename": "final_award_lusotech_v_angolan_infrastruct.md",
+          "paragraph": 214,
+          "page": 30
+        },
+        {
+          "case": "PanAfrican Minerals v. Republic of Sumbawa (CRCICA Case No. 2016/09)",
+          "filename": "final_award_panafrican_minerals_v_republic.md",
+          "paragraph": 93,
+          "page": 16
+        },
+        {
+          "case": "Metallon Corp v. Republic of Aloria (LCA Case No. 2018/12)",
+          "filename": "final_award_metallon_corp_v_republic_of_al.md",
+          "paragraph": 201,
+          "page": 32
+        },
+        {
+          "case": "Ametis Consulting v. Republic of Baroda (ICC Case No. 28155/2021)",
+          "filename": "final_award_ametis_consulting_v_republic_o.md",
+          "paragraph": 216,
+          "page": 30
+        },
+        {
+          "case": "Nile Infrastructure v. Republic of Zambu (ICC Case No. 29801/2023)",
+          "filename": "final_award_nile_infrastructure_v_republic.md",
+          "paragraph": 292,
+          "page": 44
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-non_signatory-refused",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo refused to extend the arbitration agreement to a non-signatory? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 11
+      },
+      "cases": [
+        {
+          "case": "PanAfrican Minerals v. Republic of Sumbawa (CRCICA Case No. 2016/09)",
+          "filename": "final_award_panafrican_minerals_v_republic.md",
+          "paragraph": 117,
+          "page": 19
+        },
+        {
+          "case": "Lusoma Energy v. Republic of Mavuto (ICC Case No. 26742/2019)",
+          "filename": "partial_award_jurisdiction_lusoma_energy_v_republic_of_ma.md",
+          "paragraph": 82,
+          "page": 13
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-jurisdiction_objection-upheld",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo upheld a jurisdictional objection (declined jurisdiction over some or all claims)? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Oceanic Logistics v. Republic of Tarim (LCA Case No. 2024/05)",
+          "filename": "award_jurisdiction_oceanic_logistics_v_republic_o.md",
+          "paragraph": 74,
+          "page": 12
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-jurisdiction_objection-dismissed",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo dismissed a jurisdictional objection? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Nile Infrastructure v. Republic of Zambu (ICC Case No. 29801/2023)",
+          "filename": "partial_award_jurisdiction_nile_infrastructure_v_republic.md",
+          "paragraph": 41,
+          "page": 8
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-doc_production-broad",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo ordered broad document production? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "Lusoma Energy v. Republic of Mavuto (ICC Case No. 26742/2019)",
+          "filename": "po2_lusoma_energy_v_republic_of_ma.md",
+          "paragraph": 36,
+          "page": 8
+        },
+        {
+          "case": "Solaris Power v. Republic of Gambesi (LCA Case No. 2020/08)",
+          "filename": "po2_solaris_power_v_republic_of_ga.md",
+          "paragraph": 14,
+          "page": 2
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-doc_production-narrow",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo applied a narrow standard and rejected broad document requests? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Zenith Renewables v. Republic of Benin (ICC Case No. 21596/2013)",
+          "filename": "po2_zenith_renewables_v_republic_o.md",
+          "paragraph": 31,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-bifurcation-refused",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo refused bifurcation? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "Kensa Mining v. Republic of Faru (LCA Case No. 2012/07)",
+          "filename": "po2_kensa_mining_v_republic_of_far.md",
+          "paragraph": 6,
+          "page": 2
+        },
+        {
+          "case": "ArcoBuild v. Emirate of Shamal (ICC Case No. 24288/2016)",
+          "filename": "po2_arcobuild_v_emirate_of_shamal.md",
+          "paragraph": 6,
+          "page": 2
+        },
+        {
+          "case": "Metallon Corp v. Republic of Aloria (LCA Case No. 2018/12)",
+          "filename": "po2_metallon_corp_v_republic_of_al.md",
+          "paragraph": 12,
+          "page": 3
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-security_for_costs-ordered",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo ordered security for costs? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "Eko Infrastructure v. Republic of N’dari (CRCICA Case No. 2020/11)",
+          "filename": "po2_eko_infrastructure_v_republic.md",
+          "paragraph": 42,
+          "page": 8
+        },
+        {
+          "case": "Solaris Power v. Republic of Gambesi (LCA Case No. 2020/08)",
+          "filename": "po3_solaris_power_v_republic_of_ga.md",
+          "paragraph": 41,
+          "page": 8
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-security_for_costs-refused",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo refused security for costs? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Zenith Renewables v. Republic of Benin (ICC Case No. 21596/2013)",
+          "filename": "po3_zenith_renewables_v_republic_o.md",
+          "paragraph": 35,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-tpf_disclosure-ordered",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo ordered disclosure of third-party funding? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Nile Infrastructure v. Republic of Zambu (ICC Case No. 29801/2023)",
+          "filename": "po2_nile_infrastructure_v_republic.md",
+          "paragraph": 38,
+          "page": 8
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-tpf_disclosure-declined",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo declined to order disclosure of third-party funding? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "HelioPower v. Republic of Kotia (ICC Case No. 25431/2017)",
+          "filename": "po2_heliopower_v_republic_of_kotia.md",
+          "paragraph": 50,
+          "page": 10
+        },
+        {
+          "case": "Ivory Energy v. Republic of Komba (CRCICA Case No. 2022/14)",
+          "filename": "po2_ivory_energy_v_republic_of_kom.md",
+          "paragraph": 52,
+          "page": 10
+        }
+      ]
+    },
+    {
+      "question_id": "arb_3-interim_measures-granted",
+      "arbitrator_id": "arb_3",
+      "arbitrator_name": "Dr. Amara N. Okonkwo",
+      "question": "In how many cases has Dr. Amara N. Okonkwo granted interim measures? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "LusoTech v. Angolan Infrastructure Authority (ICSID Case No. ARB/13/04)",
+          "filename": "po2_lusotech_v_angolan_infrastruct.md",
+          "paragraph": 35,
+          "page": 8
+        },
+        {
+          "case": "Eko Infrastructure v. Republic of N’dari (CRCICA Case No. 2020/11)",
+          "filename": "po3_eko_infrastructure_v_republic.md",
+          "paragraph": 11,
+          "page": 2
+        },
+        {
+          "case": "Ametis Consulting v. Republic of Baroda (ICC Case No. 28155/2021)",
+          "filename": "po2_ametis_consulting_v_republic_o.md",
+          "paragraph": 27,
+          "page": 6
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-interest-compound",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. awarded compound interest? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "Solaris Energy Inc. v. Kinetic Power Ltd. (International Commercial Arbitration Society Case No. ICAS/2011/234)",
+          "filename": "final_award_solaris_energy_inc_v_kinetic_p.md",
+          "paragraph": 166,
+          "page": 25
+        },
+        {
+          "case": "Crestline Technologies v. Horizon Electronics (Midwestern Arbitration Panel Case No. MAP-2019-457)",
+          "filename": "dissenting_opinion_crestline_technologies_v_horiz.md",
+          "paragraph": 21,
+          "page": 5
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-interest-simple",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. awarded simple interest only? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 8,
+        "max": 9
+      },
+      "cases": [
+        {
+          "case": "CrystalTech Solutions v. Aegis Global Ventures (Continental Arbitration Tribunal Case No. CAT/2012-0876)",
+          "filename": "final_award_crystaltech_solutions_v_aegis.md",
+          "paragraph": 154,
+          "page": 21
+        },
+        {
+          "case": "Atlas Maritime v. Pacifica Ports Authority (Global Trade Arbitration Center Case No. GTAC-2013-1122)",
+          "filename": "final_award_atlas_maritime_v_pacifica_port.md",
+          "paragraph": 127,
+          "page": 20
+        },
+        {
+          "case": "GreenCore Industrial v. Everest Chemicals Ltd. (International Arbitration Panel Case No. IAP/2014/559)",
+          "filename": "final_award_greencore_industrial_v_everest.md",
+          "paragraph": 146,
+          "page": 23
+        },
+        {
+          "case": "Quantum Data Systems v. Orion Telecom Ltd. (European Arbitration Court Case No. EAC/2016-1275)",
+          "filename": "final_award_quantum_data_systems_v_orion_t.md",
+          "paragraph": 176,
+          "page": 24
+        },
+        {
+          "case": "Optima Health Inc. v. Lifeline Medical Devices (Health Industry Arbitration Panel Case No. HIAP-2017-090)",
+          "filename": "final_award_optima_health_inc_v_lifeline_m.md",
+          "paragraph": 219,
+          "page": 29
+        },
+        {
+          "case": "Ironclad Manufacturing v. Baltic Steel Corp. (Northern European Arbitration Institute Case No. NEAI/2018/334)",
+          "filename": "final_award_ironclad_manufacturing_v_balti.md",
+          "paragraph": 156,
+          "page": 22
+        },
+        {
+          "case": "Vanguard Logistics v. Celestial Airlines (Transcontinental Arbitration Tribunal Case No. TAT/2020/305)",
+          "filename": "final_award_vanguard_logistics_v_celestial.md",
+          "paragraph": 304,
+          "page": 42
+        },
+        {
+          "case": "Apex Financial Group v. Meridian Technologies (Metropolitan Arbitration Center Case No. MAC-2022-741)",
+          "filename": "final_award_apex_financial_group_v_meridia.md",
+          "paragraph": 192,
+          "page": 28
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-costs-follow_event",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. applied 'costs follow the event' (loser pays)? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 14,
+        "max": 14
+      },
+      "cases": [
+        {
+          "case": "NovaGen Biotech v. Helix Therapeutics (Metropolitan Arbitration Center Case No. MAC-2011-678)",
+          "filename": "final_award_novagen_biotech_v_helix_therap.md",
+          "paragraph": 264,
+          "page": 36
+        },
+        {
+          "case": "Solaris Energy Inc. v. Kinetic Power Ltd. (International Commercial Arbitration Society Case No. ICAS/2011/234)",
+          "filename": "final_award_solaris_energy_inc_v_kinetic_p.md",
+          "paragraph": 167,
+          "page": 26
+        },
+        {
+          "case": "CrystalTech Solutions v. Aegis Global Ventures (Continental Arbitration Tribunal Case No. CAT/2012-0876)",
+          "filename": "final_award_crystaltech_solutions_v_aegis.md",
+          "paragraph": 185,
+          "page": 26
+        },
+        {
+          "case": "Atlas Maritime v. Pacifica Ports Authority (Global Trade Arbitration Center Case No. GTAC-2013-1122)",
+          "filename": "final_award_atlas_maritime_v_pacifica_port.md",
+          "paragraph": 139,
+          "page": 22
+        },
+        {
+          "case": "GreenCore Industrial v. Everest Chemicals Ltd. (International Arbitration Panel Case No. IAP/2014/559)",
+          "filename": "final_award_greencore_industrial_v_everest.md",
+          "paragraph": 161,
+          "page": 25
+        },
+        {
+          "case": "Quantum Data Systems v. Orion Telecom Ltd. (European Arbitration Court Case No. EAC/2016-1275)",
+          "filename": "final_award_quantum_data_systems_v_orion_t.md",
+          "paragraph": 191,
+          "page": 26
+        },
+        {
+          "case": "Summit Financial Group v. Apex Retailers Inc. (North-American Arbitration Forum Case No. NAAF/2015/882)",
+          "filename": "final_award_summit_financial_group_v_apex.md",
+          "paragraph": 282,
+          "page": 39
+        },
+        {
+          "case": "Dynatek Solutions v. InfraBuild Inc. (Asia-Pacific Arbitration Association Case No. APAA-2016-204)",
+          "filename": "award_jurisdiction_dynatek_solutions_v_infrabuild.md",
+          "paragraph": 47,
+          "page": 9
+        },
+        {
+          "case": "Optima Health Inc. v. Lifeline Medical Devices (Health Industry Arbitration Panel Case No. HIAP-2017-090)",
+          "filename": "final_award_optima_health_inc_v_lifeline_m.md",
+          "paragraph": 236,
+          "page": 31
+        },
+        {
+          "case": "Ironclad Manufacturing v. Baltic Steel Corp. (Northern European Arbitration Institute Case No. NEAI/2018/334)",
+          "filename": "final_award_ironclad_manufacturing_v_balti.md",
+          "paragraph": 364,
+          "page": 50
+        },
+        {
+          "case": "Crestline Technologies v. Horizon Electronics (Midwestern Arbitration Panel Case No. MAP-2019-457)",
+          "filename": "final_award_crestline_technologies_v_horiz.md",
+          "paragraph": 171,
+          "page": 23
+        },
+        {
+          "case": "Vanguard Logistics v. Celestial Airlines (Transcontinental Arbitration Tribunal Case No. TAT/2020/305)",
+          "filename": "final_award_vanguard_logistics_v_celestial.md",
+          "paragraph": 322,
+          "page": 44
+        },
+        {
+          "case": "Summit Infrastructure v. Zenith Energy Corp. (Global Arbitration Forum Case No. GAF/2021/908)",
+          "filename": "final_award_summit_infrastructure_v_zenith.md",
+          "paragraph": 155,
+          "page": 22
+        },
+        {
+          "case": "Apex Financial Group v. Meridian Technologies (Metropolitan Arbitration Center Case No. MAC-2022-741)",
+          "filename": "final_award_apex_financial_group_v_meridia.md",
+          "paragraph": 237,
+          "page": 33
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-costs-each_own",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. ordered each party to bear its own costs? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Triton Commodities Ltd. v. Bellwether Shipping Co. (Global Arbitration Forum Case No. GAF/2010/045)",
+          "filename": "final_award_triton_commodities_ltd_v_bellw.md",
+          "paragraph": 215,
+          "page": 32
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-dcf-accepted",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. accepted a DCF valuation for lost profits? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "CrystalTech Solutions v. Aegis Global Ventures (Continental Arbitration Tribunal Case No. CAT/2012-0876)",
+          "filename": "final_award_crystaltech_solutions_v_aegis.md",
+          "paragraph": 61,
+          "page": 10
+        },
+        {
+          "case": "Crestline Technologies v. Horizon Electronics (Midwestern Arbitration Panel Case No. MAP-2019-457)",
+          "filename": "final_award_crestline_technologies_v_horiz.md",
+          "paragraph": 129,
+          "page": 17
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-dcf-rejected",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. rejected DCF as too speculative? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 4
+      },
+      "cases": [
+        {
+          "case": "Solaris Energy Inc. v. Kinetic Power Ltd. (International Commercial Arbitration Society Case No. ICAS/2011/234)",
+          "filename": "final_award_solaris_energy_inc_v_kinetic_p.md",
+          "paragraph": 165,
+          "page": 25
+        },
+        {
+          "case": "Quantum Data Systems v. Orion Telecom Ltd. (European Arbitration Court Case No. EAC/2016-1275)",
+          "filename": "final_award_quantum_data_systems_v_orion_t.md",
+          "paragraph": 283,
+          "page": 39
+        },
+        {
+          "case": "Summit Financial Group v. Apex Retailers Inc. (North-American Arbitration Forum Case No. NAAF/2015/882)",
+          "filename": "final_award_summit_financial_group_v_apex.md",
+          "paragraph": 182,
+          "page": 25
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-force_majeure-accepted",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. accepted a force majeure / hardship defence? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 6,
+        "max": 8
+      },
+      "cases": [
+        {
+          "case": "Triton Commodities Ltd. v. Bellwether Shipping Co. (Global Arbitration Forum Case No. GAF/2010/045)",
+          "filename": "final_award_triton_commodities_ltd_v_bellw.md",
+          "paragraph": 185,
+          "page": 27
+        },
+        {
+          "case": "GreenCore Industrial v. Everest Chemicals Ltd. (International Arbitration Panel Case No. IAP/2014/559)",
+          "filename": "final_award_greencore_industrial_v_everest.md",
+          "paragraph": 93,
+          "page": 15
+        },
+        {
+          "case": "Ironclad Manufacturing v. Baltic Steel Corp. (Northern European Arbitration Institute Case No. NEAI/2018/334)",
+          "filename": "final_award_ironclad_manufacturing_v_balti.md",
+          "paragraph": 53,
+          "page": 8
+        },
+        {
+          "case": "Crestline Technologies v. Horizon Electronics (Midwestern Arbitration Panel Case No. MAP-2019-457)",
+          "filename": "final_award_crestline_technologies_v_horiz.md",
+          "paragraph": 125,
+          "page": 16
+        },
+        {
+          "case": "Summit Infrastructure v. Zenith Energy Corp. (Global Arbitration Forum Case No. GAF/2021/908)",
+          "filename": "final_award_summit_infrastructure_v_zenith.md",
+          "paragraph": 30,
+          "page": 5
+        },
+        {
+          "case": "Apex Financial Group v. Meridian Technologies (Metropolitan Arbitration Center Case No. MAC-2022-741)",
+          "filename": "final_award_apex_financial_group_v_meridia.md",
+          "paragraph": 120,
+          "page": 16
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-force_majeure-rejected",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. rejected a force majeure / hardship defence? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "Solaris Energy Inc. v. Kinetic Power Ltd. (International Commercial Arbitration Society Case No. ICAS/2011/234)",
+          "filename": "dissenting_opinion_solaris_energy_inc_v_kinetic_p.md",
+          "paragraph": 29,
+          "page": 6
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-limitation-time_barred",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. held claims (in whole or part) time-barred? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Atlas Maritime v. Pacifica Ports Authority (Global Trade Arbitration Center Case No. GTAC-2013-1122)",
+          "filename": "final_award_atlas_maritime_v_pacifica_port.md",
+          "paragraph": 90,
+          "page": 14
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-limitation-not_time_barred",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. rejected a limitation / time-bar defence? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "CrystalTech Solutions v. Aegis Global Ventures (Continental Arbitration Tribunal Case No. CAT/2012-0876)",
+          "filename": "final_award_crystaltech_solutions_v_aegis.md",
+          "paragraph": 113,
+          "page": 16
+        },
+        {
+          "case": "Quantum Data Systems v. Orion Telecom Ltd. (European Arbitration Court Case No. EAC/2016-1275)",
+          "filename": "final_award_quantum_data_systems_v_orion_t.md",
+          "paragraph": 44,
+          "page": 7
+        },
+        {
+          "case": "Apex Financial Group v. Meridian Technologies (Metropolitan Arbitration Center Case No. MAC-2022-741)",
+          "filename": "final_award_apex_financial_group_v_meridia.md",
+          "paragraph": 125,
+          "page": 17
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-adverse_inference-drawn",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. drew an adverse inference from non-production? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "GreenCore Industrial v. Everest Chemicals Ltd. (International Arbitration Panel Case No. IAP/2014/559)",
+          "filename": "final_award_greencore_industrial_v_everest.md",
+          "paragraph": 155,
+          "page": 24
+        },
+        {
+          "case": "Vanguard Logistics v. Celestial Airlines (Transcontinental Arbitration Tribunal Case No. TAT/2020/305)",
+          "filename": "final_award_vanguard_logistics_v_celestial.md",
+          "paragraph": 187,
+          "page": 26
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-adverse_inference-declined",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. declined to draw an adverse inference? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "NovaGen Biotech v. Helix Therapeutics (Metropolitan Arbitration Center Case No. MAC-2011-678)",
+          "filename": "final_award_novagen_biotech_v_helix_therap.md",
+          "paragraph": 151,
+          "page": 21
+        },
+        {
+          "case": "Optima Health Inc. v. Lifeline Medical Devices (Health Industry Arbitration Panel Case No. HIAP-2017-090)",
+          "filename": "final_award_optima_health_inc_v_lifeline_m.md",
+          "paragraph": 182,
+          "page": 25
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-non_signatory-refused",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. refused to extend the arbitration agreement to a non-signatory? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "Dynatek Solutions v. InfraBuild Inc. (Asia-Pacific Arbitration Association Case No. APAA-2016-204)",
+          "filename": "award_jurisdiction_dynatek_solutions_v_infrabuild.md",
+          "paragraph": 31,
+          "page": 6
+        },
+        {
+          "case": "Summit Infrastructure v. Zenith Energy Corp. (Global Arbitration Forum Case No. GAF/2021/908)",
+          "filename": "partial_award_jurisdiction_summit_infrastructure_v_zenith.md",
+          "paragraph": 60,
+          "page": 9
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-jurisdiction_objection-dismissed",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. dismissed a jurisdictional objection? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "Atlas Maritime v. Pacifica Ports Authority (Global Trade Arbitration Center Case No. GTAC-2013-1122)",
+          "filename": "partial_award_jurisdiction_atlas_maritime_v_pacifica_port.md",
+          "paragraph": 78,
+          "page": 14
+        },
+        {
+          "case": "Quantum Data Systems v. Orion Telecom Ltd. (European Arbitration Court Case No. EAC/2016-1275)",
+          "filename": "final_award_quantum_data_systems_v_orion_t.md",
+          "paragraph": 47,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-doc_production-broad",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. ordered broad document production? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "CrystalTech Solutions v. Aegis Global Ventures (Continental Arbitration Tribunal Case No. CAT/2012-0876)",
+          "filename": "po3_crystaltech_solutions_v_aegis.md",
+          "paragraph": 44,
+          "page": 8
+        },
+        {
+          "case": "Bluewave Energy v. TerraNova Resources (International Arbitration Center Case No. IAC-2019-1120)",
+          "filename": "po3_bluewave_energy_v_terranova_re.md",
+          "paragraph": 32,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-security_for_costs-ordered",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. ordered security for costs? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "CrystalTech Solutions v. Aegis Global Ventures (Continental Arbitration Tribunal Case No. CAT/2012-0876)",
+          "filename": "po2_crystaltech_solutions_v_aegis.md",
+          "paragraph": 37,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-security_for_costs-refused",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. refused security for costs? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "Quantum Data Systems v. Orion Telecom Ltd. (European Arbitration Court Case No. EAC/2016-1275)",
+          "filename": "po3_quantum_data_systems_v_orion_t.md",
+          "paragraph": 50,
+          "page": 7
+        },
+        {
+          "case": "Bluewave Energy v. TerraNova Resources (International Arbitration Center Case No. IAC-2019-1120)",
+          "filename": "po2_bluewave_energy_v_terranova_re.md",
+          "paragraph": 26,
+          "page": 6
+        },
+        {
+          "case": "Apex Financial Group v. Meridian Technologies (Metropolitan Arbitration Center Case No. MAC-2022-741)",
+          "filename": "po2_apex_financial_group_v_meridia.md",
+          "paragraph": 26,
+          "page": 5
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-tpf_disclosure-ordered",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. ordered disclosure of third-party funding? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "Solaris Energy Inc. v. Kinetic Power Ltd. (International Commercial Arbitration Society Case No. ICAS/2011/234)",
+          "filename": "po2_solaris_energy_inc_v_kinetic_p.md",
+          "paragraph": 11,
+          "page": 2
+        },
+        {
+          "case": "Optima Health Inc. v. Lifeline Medical Devices (Health Industry Arbitration Panel Case No. HIAP-2017-090)",
+          "filename": "po2_optima_health_inc_v_lifeline_m.md",
+          "paragraph": 28,
+          "page": 5
+        },
+        {
+          "case": "Summit Infrastructure v. Zenith Energy Corp. (Global Arbitration Forum Case No. GAF/2021/908)",
+          "filename": "po2_summit_infrastructure_v_zenith.md",
+          "paragraph": 21,
+          "page": 4
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-interim_measures-granted",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. granted interim measures? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "Crestline Technologies v. Horizon Electronics (Midwestern Arbitration Panel Case No. MAP-2019-457)",
+          "filename": "po2_crestline_technologies_v_horiz.md",
+          "paragraph": 12,
+          "page": 2
+        }
+      ]
+    },
+    {
+      "question_id": "arb_4-interim_measures-refused",
+      "arbitrator_id": "arb_4",
+      "arbitrator_name": "James R. Whitfield, Esq.",
+      "question": "In how many cases has James R. Whitfield, Esq. refused interim measures? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "Quantum Data Systems v. Orion Telecom Ltd. (European Arbitration Court Case No. EAC/2016-1275)",
+          "filename": "po2_quantum_data_systems_v_orion_t.md",
+          "paragraph": 30,
+          "page": 6
+        },
+        {
+          "case": "Vanguard Logistics v. Celestial Airlines (Transcontinental Arbitration Tribunal Case No. TAT/2020/305)",
+          "filename": "po2_vanguard_logistics_v_celestial.md",
+          "paragraph": 36,
+          "page": 8
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-interest-compound",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka awarded compound interest? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "VectorSoft v. Innochip Electronics (Singapore International Arbitration Centre (SIAC) Case No. SIAC 123/2012)",
+          "filename": "final_award_vectorsoft_v_innochip_electron.md",
+          "paragraph": 172,
+          "page": 25
+        },
+        {
+          "case": "TechFabrics Inc. v. AsiaNano Innovations (Singapore International Arbitration Centre (SIAC) Case No. SIAC 2014/054)",
+          "filename": "dissenting_opinion_techfabrics_inc_v_asianano_inn.md",
+          "paragraph": 45,
+          "page": 9
+        },
+        {
+          "case": "EnerGen v. Suiyo Solar (Singapore International Arbitration Centre (SIAC) Case No. SIAC 20-104)",
+          "filename": "final_award_energen_v_suiyo_solar.md",
+          "paragraph": 86,
+          "page": 14
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-interest-simple",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka awarded simple interest only? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 9,
+        "max": 9
+      },
+      "cases": [
+        {
+          "case": "Hikari Semiconductors v. NovaChip Designs (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 11-023)",
+          "filename": "final_award_hikari_semiconductors_v_novach.md",
+          "paragraph": 207,
+          "page": 31
+        },
+        {
+          "case": "OptiNet v. Zenith Comms (American Arbitration Association / International Centre for Dispute Resolution (AAA-ICDR) Case No. ICDR 12-301)",
+          "filename": "final_award_optinet_v_zenith_comms.md",
+          "paragraph": 178,
+          "page": 27
+        },
+        {
+          "case": "CoralTech v. Sanyo MicroSystems (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 13-047)",
+          "filename": "final_award_coraltech_v_sanyo_microsystems.md",
+          "paragraph": 236,
+          "page": 33
+        },
+        {
+          "case": "GlobeTech Solutions v. Nanoflex Corp. (American Arbitration Association (AAA) Case No. AAA 15-498)",
+          "filename": "final_award_globetech_solutions_v_nanoflex.md",
+          "paragraph": 153,
+          "page": 22
+        },
+        {
+          "case": "Altura Microsystems v. Hanwei Technologies (American Arbitration Association (AAA) Case No. AAA 17-602)",
+          "filename": "final_award_altura_microsystems_v_hanwei_t.md",
+          "paragraph": 185,
+          "page": 24
+        },
+        {
+          "case": "NeoWave v. Vertex Optics (Singapore International Arbitration Centre (SIAC) Case No. SIAC 2017/089)",
+          "filename": "final_award_neowave_v_vertex_optics.md",
+          "paragraph": 127,
+          "page": 19
+        },
+        {
+          "case": "Dynatek v. Satori Electronics (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 18-080)",
+          "filename": "final_award_dynatek_v_satori_electronics.md",
+          "paragraph": 231,
+          "page": 34
+        },
+        {
+          "case": "Cobalt Microsystems v. Riyo Tech (American Arbitration Association (AAA) Case No. AAA 20-095)",
+          "filename": "final_award_cobalt_microsystems_v_riyo_tec.md",
+          "paragraph": 207,
+          "page": 30
+        },
+        {
+          "case": "PureVision Optics v. NeoGlaze Technologies (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 21-065)",
+          "filename": "final_award_purevision_optics_v_neoglaze_t.md",
+          "paragraph": 159,
+          "page": 24
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-costs-follow_event",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka applied 'costs follow the event' (loser pays)? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 12,
+        "max": 12
+      },
+      "cases": [
+        {
+          "case": "Hikari Semiconductors v. NovaChip Designs (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 11-023)",
+          "filename": "final_award_hikari_semiconductors_v_novach.md",
+          "paragraph": 233,
+          "page": 35
+        },
+        {
+          "case": "OptiNet v. Zenith Comms (American Arbitration Association / International Centre for Dispute Resolution (AAA-ICDR) Case No. ICDR 12-301)",
+          "filename": "final_award_optinet_v_zenith_comms.md",
+          "paragraph": 192,
+          "page": 29
+        },
+        {
+          "case": "VectorSoft v. Innochip Electronics (Singapore International Arbitration Centre (SIAC) Case No. SIAC 123/2012)",
+          "filename": "final_award_vectorsoft_v_innochip_electron.md",
+          "paragraph": 216,
+          "page": 30
+        },
+        {
+          "case": "CoralTech v. Sanyo MicroSystems (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 13-047)",
+          "filename": "final_award_coraltech_v_sanyo_microsystems.md",
+          "paragraph": 246,
+          "page": 35
+        },
+        {
+          "case": "TechFabrics Inc. v. AsiaNano Innovations (Singapore International Arbitration Centre (SIAC) Case No. SIAC 2014/054)",
+          "filename": "final_award_techfabrics_inc_v_asianano_inn.md",
+          "paragraph": 173,
+          "page": 28
+        },
+        {
+          "case": "Altura Microsystems v. Hanwei Technologies (American Arbitration Association (AAA) Case No. AAA 17-602)",
+          "filename": "final_award_altura_microsystems_v_hanwei_t.md",
+          "paragraph": 197,
+          "page": 26
+        },
+        {
+          "case": "NeoWave v. Vertex Optics (Singapore International Arbitration Centre (SIAC) Case No. SIAC 2017/089)",
+          "filename": "final_award_neowave_v_vertex_optics.md",
+          "paragraph": 135,
+          "page": 20
+        },
+        {
+          "case": "Dynatek v. Satori Electronics (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 18-080)",
+          "filename": "final_award_dynatek_v_satori_electronics.md",
+          "paragraph": 271,
+          "page": 40
+        },
+        {
+          "case": "ClearView Optics v. LumiTech Ltd. (Singapore International Arbitration Centre (SIAC) Case No. SIAC 18-222)",
+          "filename": "final_award_clearview_optics_v_lumitech_lt.md",
+          "paragraph": 193,
+          "page": 27
+        },
+        {
+          "case": "Cobalt Microsystems v. Riyo Tech (American Arbitration Association (AAA) Case No. AAA 20-095)",
+          "filename": "final_award_cobalt_microsystems_v_riyo_tec.md",
+          "paragraph": 220,
+          "page": 33
+        },
+        {
+          "case": "EnerGen v. Suiyo Solar (Singapore International Arbitration Centre (SIAC) Case No. SIAC 20-104)",
+          "filename": "final_award_energen_v_suiyo_solar.md",
+          "paragraph": 101,
+          "page": 16
+        },
+        {
+          "case": "PureVision Optics v. NeoGlaze Technologies (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 21-065)",
+          "filename": "final_award_purevision_optics_v_neoglaze_t.md",
+          "paragraph": 173,
+          "page": 26
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-costs-each_own",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka ordered each party to bear its own costs? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "GlobeTech Solutions v. Nanoflex Corp. (American Arbitration Association (AAA) Case No. AAA 15-498)",
+          "filename": "final_award_globetech_solutions_v_nanoflex.md",
+          "paragraph": 181,
+          "page": 26
+        },
+        {
+          "case": "MegaVision Electronics v. Kinsei Display (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 16-111)",
+          "filename": "final_award_megavision_electronics_v_kinse.md",
+          "paragraph": 224,
+          "page": 32
+        },
+        {
+          "case": "Skyline Semiconductors v. OriginFab Designs (Singapore International Arbitration Centre (SIAC) Case No. SIAC 22-150)",
+          "filename": "award_jurisdiction_skyline_semiconductors_v_origi.md",
+          "paragraph": 42,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-dcf-accepted",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka accepted a DCF valuation for lost profits? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 6,
+        "max": 7
+      },
+      "cases": [
+        {
+          "case": "Hikari Semiconductors v. NovaChip Designs (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 11-023)",
+          "filename": "final_award_hikari_semiconductors_v_novach.md",
+          "paragraph": 68,
+          "page": 10
+        },
+        {
+          "case": "OptiNet v. Zenith Comms (American Arbitration Association / International Centre for Dispute Resolution (AAA-ICDR) Case No. ICDR 12-301)",
+          "filename": "final_award_optinet_v_zenith_comms.md",
+          "paragraph": 136,
+          "page": 21
+        },
+        {
+          "case": "VectorSoft v. Innochip Electronics (Singapore International Arbitration Centre (SIAC) Case No. SIAC 123/2012)",
+          "filename": "final_award_vectorsoft_v_innochip_electron.md",
+          "paragraph": 159,
+          "page": 23
+        },
+        {
+          "case": "CoralTech v. Sanyo MicroSystems (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 13-047)",
+          "filename": "final_award_coraltech_v_sanyo_microsystems.md",
+          "paragraph": 147,
+          "page": 21
+        },
+        {
+          "case": "TechFabrics Inc. v. AsiaNano Innovations (Singapore International Arbitration Centre (SIAC) Case No. SIAC 2014/054)",
+          "filename": "final_award_techfabrics_inc_v_asianano_inn.md",
+          "paragraph": 93,
+          "page": 15
+        },
+        {
+          "case": "NeoWave v. Vertex Optics (Singapore International Arbitration Centre (SIAC) Case No. SIAC 2017/089)",
+          "filename": "final_award_neowave_v_vertex_optics.md",
+          "paragraph": 87,
+          "page": 14
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-dcf-rejected",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka rejected DCF as too speculative? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "Dynatek v. Satori Electronics (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 18-080)",
+          "filename": "final_award_dynatek_v_satori_electronics.md",
+          "paragraph": 152,
+          "page": 23
+        },
+        {
+          "case": "Cobalt Microsystems v. Riyo Tech (American Arbitration Association (AAA) Case No. AAA 20-095)",
+          "filename": "final_award_cobalt_microsystems_v_riyo_tec.md",
+          "paragraph": 195,
+          "page": 28
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-force_majeure-rejected",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka rejected a force majeure / hardship defence? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 5,
+        "max": 6
+      },
+      "cases": [
+        {
+          "case": "GlobeTech Solutions v. Nanoflex Corp. (American Arbitration Association (AAA) Case No. AAA 15-498)",
+          "filename": "final_award_globetech_solutions_v_nanoflex.md",
+          "paragraph": 115,
+          "page": 17
+        },
+        {
+          "case": "TechFabrics Inc. v. AsiaNano Innovations (Singapore International Arbitration Centre (SIAC) Case No. SIAC 2014/054)",
+          "filename": "final_award_techfabrics_inc_v_asianano_inn.md",
+          "paragraph": 88,
+          "page": 14
+        },
+        {
+          "case": "MegaVision Electronics v. Kinsei Display (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 16-111)",
+          "filename": "final_award_megavision_electronics_v_kinse.md",
+          "paragraph": 239,
+          "page": 34
+        },
+        {
+          "case": "ClearView Optics v. LumiTech Ltd. (Singapore International Arbitration Centre (SIAC) Case No. SIAC 18-222)",
+          "filename": "final_award_clearview_optics_v_lumitech_lt.md",
+          "paragraph": 129,
+          "page": 18
+        },
+        {
+          "case": "PureVision Optics v. NeoGlaze Technologies (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 21-065)",
+          "filename": "final_award_purevision_optics_v_neoglaze_t.md",
+          "paragraph": 101,
+          "page": 16
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-limitation-time_barred",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka held claims (in whole or part) time-barred? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "Hikari Semiconductors v. NovaChip Designs (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 11-023)",
+          "filename": "dissenting_opinion_hikari_semiconductors_v_novach.md",
+          "paragraph": 51,
+          "page": 11
+        },
+        {
+          "case": "MegaVision Electronics v. Kinsei Display (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 16-111)",
+          "filename": "final_award_megavision_electronics_v_kinse.md",
+          "paragraph": 215,
+          "page": 30
+        },
+        {
+          "case": "Altura Microsystems v. Hanwei Technologies (American Arbitration Association (AAA) Case No. AAA 17-602)",
+          "filename": "final_award_altura_microsystems_v_hanwei_t.md",
+          "paragraph": 209,
+          "page": 29
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-limitation-not_time_barred",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka rejected a limitation / time-bar defence? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "GlobeTech Solutions v. Nanoflex Corp. (American Arbitration Association (AAA) Case No. AAA 15-498)",
+          "filename": "final_award_globetech_solutions_v_nanoflex.md",
+          "paragraph": 172,
+          "page": 25
+        },
+        {
+          "case": "NeoWave v. Vertex Optics (Singapore International Arbitration Centre (SIAC) Case No. SIAC 2017/089)",
+          "filename": "final_award_neowave_v_vertex_optics.md",
+          "paragraph": 41,
+          "page": 7
+        },
+        {
+          "case": "EnerGen v. Suiyo Solar (Singapore International Arbitration Centre (SIAC) Case No. SIAC 20-104)",
+          "filename": "final_award_energen_v_suiyo_solar.md",
+          "paragraph": 73,
+          "page": 12
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-adverse_inference-declined",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka declined to draw an adverse inference? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "VectorSoft v. Innochip Electronics (Singapore International Arbitration Centre (SIAC) Case No. SIAC 123/2012)",
+          "filename": "final_award_vectorsoft_v_innochip_electron.md",
+          "paragraph": 173,
+          "page": 25
+        },
+        {
+          "case": "CoralTech v. Sanyo MicroSystems (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 13-047)",
+          "filename": "final_award_coraltech_v_sanyo_microsystems.md",
+          "paragraph": 180,
+          "page": 26
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-non_signatory-extended",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka extended the arbitration agreement to a non-signatory? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "NeoWave v. Vertex Optics (Singapore International Arbitration Centre (SIAC) Case No. SIAC 2017/089)",
+          "filename": "partial_award_jurisdiction_neowave_v_vertex_optics.md",
+          "paragraph": 48,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-non_signatory-refused",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka refused to extend the arbitration agreement to a non-signatory? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 2,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "VectorSoft v. Innochip Electronics (Singapore International Arbitration Centre (SIAC) Case No. SIAC 123/2012)",
+          "filename": "final_award_vectorsoft_v_innochip_electron.md",
+          "paragraph": 174,
+          "page": 25
+        },
+        {
+          "case": "Skyline Semiconductors v. OriginFab Designs (Singapore International Arbitration Centre (SIAC) Case No. SIAC 22-150)",
+          "filename": "award_jurisdiction_skyline_semiconductors_v_origi.md",
+          "paragraph": 61,
+          "page": 10
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-jurisdiction_objection-dismissed",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka dismissed a jurisdictional objection? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 2
+      },
+      "cases": [
+        {
+          "case": "MegaVision Electronics v. Kinsei Display (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 16-111)",
+          "filename": "partial_award_jurisdiction_megavision_electronics_v_kinse.md",
+          "paragraph": 102,
+          "page": 17
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-doc_production-broad",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka ordered broad document production? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "QuantumEdge v. SunWave Electronics (American Arbitration Association (AAA) Case No. AAA 24-011)",
+          "filename": "po3_quantumedge_v_sunwave_electron.md",
+          "paragraph": 44,
+          "page": 8
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-doc_production-narrow",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka applied a narrow standard and rejected broad document requests? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 4,
+        "max": 4
+      },
+      "cases": [
+        {
+          "case": "CoralTech v. Sanyo MicroSystems (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 13-047)",
+          "filename": "po2_coraltech_v_sanyo_microsystems.md",
+          "paragraph": 31,
+          "page": 5
+        },
+        {
+          "case": "NeoWave v. Vertex Optics (Singapore International Arbitration Centre (SIAC) Case No. SIAC 2017/089)",
+          "filename": "po2_neowave_v_vertex_optics.md",
+          "paragraph": 14,
+          "page": 3
+        },
+        {
+          "case": "Cobalt Microsystems v. Riyo Tech (American Arbitration Association (AAA) Case No. AAA 20-095)",
+          "filename": "po2_cobalt_microsystems_v_riyo_tec.md",
+          "paragraph": 26,
+          "page": 5
+        },
+        {
+          "case": "PureVision Optics v. NeoGlaze Technologies (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 21-065)",
+          "filename": "po3_purevision_optics_v_neoglaze_t.md",
+          "paragraph": 21,
+          "page": 5
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-bifurcation-granted",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka granted bifurcation? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "GlobeTech Solutions v. Nanoflex Corp. (American Arbitration Association (AAA) Case No. AAA 15-498)",
+          "filename": "po2_globetech_solutions_v_nanoflex.md",
+          "paragraph": 35,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-bifurcation-refused",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka refused bifurcation? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "VectorSoft v. Innochip Electronics (Singapore International Arbitration Centre (SIAC) Case No. SIAC 123/2012)",
+          "filename": "po2_vectorsoft_v_innochip_electron.md",
+          "paragraph": 47,
+          "page": 9
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-security_for_costs-ordered",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka ordered security for costs? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "PureVision Optics v. NeoGlaze Technologies (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 21-065)",
+          "filename": "po2_purevision_optics_v_neoglaze_t.md",
+          "paragraph": 42,
+          "page": 8
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-security_for_costs-refused",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka refused security for costs? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 3,
+        "max": 3
+      },
+      "cases": [
+        {
+          "case": "GlobeTech Solutions v. Nanoflex Corp. (American Arbitration Association (AAA) Case No. AAA 15-498)",
+          "filename": "po3_globetech_solutions_v_nanoflex.md",
+          "paragraph": 14,
+          "page": 3
+        },
+        {
+          "case": "MegaVision Electronics v. Kinsei Display (Japan Commercial Arbitration Association (JCAA) Case No. JCAA 16-111)",
+          "filename": "po2_megavision_electronics_v_kinse.md",
+          "paragraph": 54,
+          "page": 9
+        },
+        {
+          "case": "EnerGen v. Suiyo Solar (Singapore International Arbitration Centre (SIAC) Case No. SIAC 20-104)",
+          "filename": "po2_energen_v_suiyo_solar.md",
+          "paragraph": 38,
+          "page": 7
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-tpf_disclosure-ordered",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka ordered disclosure of third-party funding? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "OptiNet v. Zenith Comms (American Arbitration Association / International Centre for Dispute Resolution (AAA-ICDR) Case No. ICDR 12-301)",
+          "filename": "po2_optinet_v_zenith_comms.md",
+          "paragraph": 14,
+          "page": 2
+        }
+      ]
+    },
+    {
+      "question_id": "arb_5-interim_measures-refused",
+      "arbitrator_id": "arb_5",
+      "arbitrator_name": "Dr. Yuki Tanaka",
+      "question": "In how many cases has Dr. Yuki Tanaka refused interim measures? List each case and cite the paragraph(s).",
+      "count": {
+        "min": 1,
+        "max": 1
+      },
+      "cases": [
+        {
+          "case": "QuantumEdge v. SunWave Electronics (American Arbitration Association (AAA) Case No. AAA 24-011)",
+          "filename": "po2_quantumedge_v_sunwave_electron.md",
+          "paragraph": 33,
+          "page": 7
+        }
+      ]
+    }
+  ]
+}

@@ -1,10 +1,12 @@
 import { useEffect, useState } from "react";
 import { listDocuments } from "../api";
-import { ArbitratorDocument, Cell, Column, ResearchTable, Row, Source } from "../types";
+import { ArbitratorDocument, Cell, Citation, Column, ResearchTable, Row } from "../types";
+import { CitationCount, CitationList, CitationPanel } from "./Citations";
 
 interface Props {
   table: ResearchTable;
   onStart: (tableId: string) => void;
+  onRetryFailed: (tableId: string) => Promise<void> | void;
 }
 
 interface CellDetail {
@@ -31,7 +33,7 @@ function CellStatusBadge({ status }: { status: Cell["status"] }) {
   return null;
 }
 
-function ConfidenceDot({ confidence }: { confidence?: string }) {
+function ConfidenceDot({ confidence }: { confidence?: string | null }) {
   const colors: Record<string, string> = {
     high: "bg-green-400",
     medium: "bg-amber-400",
@@ -41,14 +43,30 @@ function ConfidenceDot({ confidence }: { confidence?: string }) {
   return <span className={`inline-block w-2 h-2 rounded-full ${colors[confidence] ?? "bg-gray-300"} flex-shrink-0`} />;
 }
 
-export default function ResearchTableView({ table, onStart }: Props) {
+function startLabel(status: ResearchTable["status"]): string {
+  if (status === "running") return "Running...";
+  if (status === "done") return "Completed";
+  return "Start Research";
+}
+
+export default function ResearchTableView({ table, onStart, onRetryFailed }: Props) {
   const [detail, setDetail] = useState<CellDetail | null>(null);
   const [docsFor, setDocsFor] = useState<Row | null>(null);
+  const [retrying, setRetrying] = useState(false);
   const isRunning = table.status === "running";
 
-  const pendingCount = table.cells.filter((c) => c.status === "pending").length;
   const doneCount = table.cells.filter((c) => c.status === "done").length;
+  const failedCount = table.cells.filter((c) => c.status === "failed").length;
   const total = table.cells.length;
+
+  async function handleRetry() {
+    setRetrying(true);
+    try {
+      await onRetryFailed(table.id);
+    } finally {
+      setRetrying(false);
+    }
+  }
 
   return (
     <div>
@@ -62,11 +80,21 @@ export default function ResearchTableView({ table, onStart }: Props) {
           {total > 0 && (
             <span className="text-sm text-gray-500">
               {doneCount} / {total} cells done
+              {failedCount > 0 && <span className="text-red-500">, {failedCount} failed</span>}
             </span>
+          )}
+          {failedCount > 0 && (
+            <button
+              onClick={handleRetry}
+              disabled={retrying}
+              className="px-4 py-2.5 border border-red-200 text-red-700 text-sm font-medium rounded-lg hover:bg-red-50 disabled:opacity-50 disabled:cursor-not-allowed"
+            >
+              Retry failed
+            </button>
           )}
           <button
             onClick={() => onStart(table.id)}
-            disabled={isRunning}
+            disabled={table.status !== "draft"}
             className="px-5 py-2.5 bg-blue-600 text-white text-sm font-medium rounded-lg hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed flex items-center gap-2"
           >
             {isRunning && (
@@ -75,7 +103,7 @@ export default function ResearchTableView({ table, onStart }: Props) {
                 <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z" />
               </svg>
             )}
-            {isRunning ? "Running..." : pendingCount === total ? "Start Research" : "Restart"}
+            {startLabel(table.status)}
           </button>
         </div>
       </div>
@@ -140,13 +168,24 @@ export default function ResearchTableView({ table, onStart }: Props) {
                       ) : cell.status === "working" ? (
                         <CellStatusBadge status="working" />
                       ) : cell.status === "failed" ? (
-                        <CellStatusBadge status="failed" />
+                        <div>
+                          <CellStatusBadge status="failed" />
+                          {cell.error && (
+                            <p
+                              className="text-red-600 text-xs leading-relaxed line-clamp-3 break-words"
+                              title={cell.error}
+                            >
+                              {cell.error}
+                            </p>
+                          )}
+                        </div>
                       ) : (
                         <div className="flex items-start gap-1.5">
                           <ConfidenceDot confidence={cell.confidence} />
                           <span className="text-gray-800 line-clamp-3 text-xs leading-relaxed">
                             {cell.value}
                           </span>
+                          <CitationCount count={cell.citations?.length ?? 0} />
                         </div>
                       )}
                     </td>
@@ -257,6 +296,7 @@ function DocsModal({ row, onClose }: { row: Row; onClose: () => void }) {
 
 function CellDetailModal({ detail, onClose }: { detail: CellDetail; onClose: () => void }) {
   const { row, column, cell } = detail;
+  const [activeCitation, setActiveCitation] = useState<Citation | null>(null);
 
   return (
     <div
@@ -305,27 +345,22 @@ function CellDetailModal({ detail, onClose }: { detail: CellDetail; onClose: () 
             </div>
           )}
 
-          {cell.sources && cell.sources.length > 0 && (
-            <div>
-              <p className="text-sm font-medium text-gray-700 mb-2">Sources</p>
-              <ul className="space-y-1">
-                {cell.sources.map((src: Source, i: number) => (
-                  <li key={i}>
-                    <a
-                      href={src.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-sm text-blue-600 hover:underline"
-                    >
-                      {src.title || src.url}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
+          <div>
+            <p className="text-sm font-medium text-gray-700 mb-2">
+              Citations{cell.citations && cell.citations.length > 0 ? ` (${cell.citations.length})` : ""}
+            </p>
+            {cell.citations && cell.citations.length > 0 ? (
+              <CitationList citations={cell.citations} onSelect={setActiveCitation} />
+            ) : (
+              <p className="text-sm text-gray-400">No supporting passages cited.</p>
+            )}
+          </div>
         </div>
       </div>
+
+      {activeCitation && (
+        <CitationPanel citation={activeCitation} onClose={() => setActiveCitation(null)} />
+      )}
     </div>
   );
 }

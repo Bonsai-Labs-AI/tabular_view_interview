@@ -7,9 +7,8 @@ from __future__ import annotations
 
 import faiss
 import numpy as np
-from openai import AsyncOpenAI
 
-from ..config import settings
+from .. import llm
 
 EMBEDDING_MODEL = "text-embedding-3-small"
 EMBEDDING_DIM = 1536
@@ -19,8 +18,7 @@ async def embed_texts(texts: list[str]) -> np.ndarray:
     if not texts:
         return np.zeros((0, EMBEDDING_DIM), dtype="float32")
 
-    client = AsyncOpenAI(api_key=settings.openai_api_key)
-    response = await client.embeddings.create(
+    response = await llm.client().embeddings.create(
         model=EMBEDDING_MODEL,
         input=texts,
     )

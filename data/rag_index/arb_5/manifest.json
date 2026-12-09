@@ -1,8 +1,15 @@
 {
   "arbitrator_id": "arb_5",
-  "num_chunks": 180,
-  "num_documents": 13,
+  "num_chunks": 2434,
+  "num_documents": 52,
   "embedding_model": "text-embedding-3-small",
   "embedding_dim": 1536,
-  "built_at": "2026-06-17T05:39:03.546289+00:00"
+  "chunker": {
+    "version": "2.0",
+    "tokenizer": "cl100k_base",
+    "target_tokens": 350,
+    "max_tokens": 600,
+    "overlap_max_tokens": 80
+  },
+  "built_at": "2026-10-27T09:34:08.270982+00:00"
 }

@@ -1,17 +1,18 @@
 """Shared test fixtures.
 
 Provides:
-- An isolated in-memory SQLite engine + session factory per test
+- An isolated file-backed SQLite engine + session factory per test, configured
+  like production (WAL, busy timeout, one connection per session) so
+  concurrent transactions behave as they do across workers
 - Monkeypatches `app.database.async_session` (and modules that imported it) so
-  application code runs against the in-memory DB
+  application code runs against the test DB
 - A FastAPI `httpx.AsyncClient` bound to the app
-- Helpers + fixtures to monkeypatch OpenAI `AsyncOpenAI.chat.completions.create`
-  with scripted tool-call responses
-- A fixture that monkeypatches `tavily.TavilyClient.search` with deterministic
-  results
+- Helpers + fixtures to replace the LLM gateway's raw OpenAI client with
+  scripted tool-call responses
 """
 from __future__ import annotations
 
+import asyncio
 import json
 import sys
 from pathlib import Path
@@ -21,7 +22,7 @@ from typing import Any, Callable, Iterable
 import pytest
 import pytest_asyncio
 from httpx import ASGITransport, AsyncClient
-from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
+from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker
 
 # Make the backend package importable when running `pytest` from backend/.
 _BACKEND_ROOT = Path(__file__).resolve().parent.parent
@@ -29,6 +30,7 @@ if str(_BACKEND_ROOT) not in sys.path:
     sys.path.insert(0, str(_BACKEND_ROOT))
 
 from app import database as app_database  # noqa: E402
+from app import llm as app_llm  # noqa: E402
 from app import orchestrator as orchestrator_module  # noqa: E402
 from app import seed_documents as seed_documents_module  # noqa: E402
 from app import sse as app_sse  # noqa: E402
@@ -43,19 +45,9 @@ from app.workers import cell_worker  # noqa: E402
 
 
 @pytest_asyncio.fixture
-async def engine():
-    """Fresh in-memory SQLite engine per test.
-
-    We use a single shared connection by setting poolclass=StaticPool so the
-    in-memory database persists across async sessions during the test.
-    """
-    from sqlalchemy.pool import StaticPool
-
-    engine = create_async_engine(
-        "sqlite+aiosqlite:///:memory:",
-        connect_args={"check_same_thread": False},
-        poolclass=StaticPool,
-    )
+async def engine(tmp_path):
+    """Fresh SQLite database file per test, built with the app's engine factory."""
+    engine = app_database.make_engine(f"sqlite+aiosqlite:///{(tmp_path / 'test.db').as_posix()}")
     # Ensure all models are registered before creating tables.
     from app import models  # noqa: F401
 
@@ -83,12 +75,9 @@ async def patch_async_session(session_factory, monkeypatch):
     monkeypatch.setattr(app_database, "async_session", session_factory, raising=True)
     monkeypatch.setattr(cell_worker, "async_session", session_factory, raising=True)
     monkeypatch.setattr(seed_documents_module, "async_session", session_factory, raising=True)
-
-    # `get_db` also uses async_session inside app.database, so patching there is
-    # enough for routes that use `Depends(get_db)`. But routes/tables.py imported
-    # the symbol directly too — check and patch if present.
-    if hasattr(tables_route, "async_session"):
-        monkeypatch.setattr(tables_route, "async_session", session_factory, raising=True)
+    # `get_db` and `write_session` look the symbol up in app.database, so the
+    # patch above covers them; routes/tables.py imported it directly too.
+    monkeypatch.setattr(tables_route, "async_session", session_factory, raising=True)
 
     yield
 
@@ -114,18 +103,41 @@ async def patch_orchestrator_dispatch(monkeypatch):
     """Replace orchestrator.enqueue_cell with an inline fill_cell call.
 
     Real production path: orchestrator.enqueue_cell -> Celery -> worker
-    process -> asyncio.run(fill_cell(cell_id)). For tests we collapse that to
-    `asyncio.create_task(fill_cell(cell_id))` so the agent loop runs in the
-    test's event loop. Tests that want to stub the worker further can patch
-    `app.orchestrator.enqueue_cell` directly.
+    process -> fill_cell(cell_id) on the worker's event loop. For tests we
+    collapse that to `asyncio.create_task(fill_cell(cell_id))` so the agent
+    loop runs in the test's event loop. Tests that want to stub the worker
+    further can patch `app.orchestrator.enqueue_cell` directly.
+
+    Yields the list of spawned tasks; any still running at teardown are
+    awaited so they never outlive the test database.
     """
-    import asyncio as _asyncio
+    spawned: list[asyncio.Task] = []
+    loop = asyncio.get_running_loop()
+
+    def spawn(cell_id: str) -> None:
+        spawned.append(loop.create_task(cell_worker.fill_cell(cell_id)))
 
     def inline_enqueue(cell_id: str) -> None:
-        _asyncio.create_task(cell_worker.fill_cell(cell_id))
+        # The orchestrator publishes from a worker thread; hop back onto the loop.
+        loop.call_soon_threadsafe(spawn, cell_id)
 
     monkeypatch.setattr(orchestrator_module, "enqueue_cell", inline_enqueue)
+    yield spawned
+    if spawned:
+        await asyncio.wait(spawned, timeout=10)
+
+
+@pytest.fixture(autouse=True)
+def offline_llm(monkeypatch):
+    """Never reach the real OpenAI API from tests; start each test with a fresh gateway."""
+
+    def no_network():
+        raise AssertionError("Tests must install a scripted OpenAI client (scripted_openai_factory)")
+
+    monkeypatch.setattr(app_llm, "_new_raw_client", no_network)
+    app_llm.reset_client()
     yield
+    app_llm.reset_client()
 
 
 # ---------------------------------------------------------------------------
@@ -183,14 +195,9 @@ def make_response(
     return SimpleNamespace(choices=[SimpleNamespace(message=message)])
 
 
-def make_planner_response(text: str = "Search the web and read the CV.") -> Any:
-    return make_response(content=text)
-
-
-def make_submit_findings_response(summary: str = "summary", sources: list | None = None) -> Any:
-    sources = sources or [{"title": "T", "url": "https://example.com"}]
+def make_submit_findings_response(summary: str = "summary", evidence: list | None = None) -> Any:
     return make_response(
-        tool_calls=[make_tool_call("submit_findings", {"summary": summary, "sources": sources})]
+        tool_calls=[make_tool_call("submit_findings", {"summary": summary, "evidence": evidence or []})]
     )
 
 
@@ -198,9 +205,8 @@ def make_submit_answer_response(
     answer: str = "the answer",
     confidence: str = "high",
     reasoning: str = "because reasons",
-    sources: list | None = None,
+    citations: list | None = None,
 ) -> Any:
-    sources = sources or [{"title": "T", "url": "https://example.com"}]
     return make_response(
         tool_calls=[
             make_tool_call(
@@ -209,7 +215,7 @@ def make_submit_answer_response(
                     "answer": answer,
                     "confidence": confidence,
                     "reasoning": reasoning,
-                    "sources": sources,
+                    "citations": citations or [],
                 },
             )
         ]
@@ -217,8 +223,8 @@ def make_submit_answer_response(
 
 
 class _ScriptedOpenAI:
-    """Drop-in fake for AsyncOpenAI whose .chat.completions.create returns the
-    next response from a scripted queue.
+    """Drop-in fake for the raw AsyncOpenAI client whose
+    .chat.completions.create returns the next response from a scripted queue.
 
     Usage:
         fake = _ScriptedOpenAI([resp1, resp2, ...])
@@ -237,7 +243,7 @@ class _ScriptedOpenAI:
         self.calls: list[dict] = []
         self.chat = SimpleNamespace(completions=SimpleNamespace(create=self._create))
 
-    def __call__(self, *args, **kwargs):  # so `AsyncOpenAI(api_key=...)` returns self
+    def __call__(self, *args, **kwargs):  # usable as a client factory too
         return self
 
     async def _create(self, **kwargs):
@@ -251,9 +257,11 @@ class _ScriptedOpenAI:
 
 @pytest.fixture
 def scripted_openai_factory(monkeypatch):
-    """Return a factory that installs a scripted AsyncOpenAI everywhere needed.
+    """Return a factory that installs a scripted raw client behind the LLM gateway.
 
-    Returns the `_ScriptedOpenAI` so tests can inspect `.calls`.
+    Every app code path (cell worker, propose-columns, embeddings) gets the
+    gateway from `app.llm.client()`, which builds its raw client with
+    `_new_raw_client`. Returns the `_ScriptedOpenAI` so tests can inspect `.calls`.
     """
 
     def install(
@@ -262,46 +270,8 @@ def scripted_openai_factory(monkeypatch):
         handler: Callable[..., Any] | None = None,
     ) -> _ScriptedOpenAI:
         fake = _ScriptedOpenAI(responses, handler=handler)
-        # Patch AsyncOpenAI in the modules that imported it directly.
-        monkeypatch.setattr(cell_worker, "AsyncOpenAI", fake, raising=True)
-        monkeypatch.setattr(tables_route, "AsyncOpenAI", fake, raising=True)
+        monkeypatch.setattr(app_llm, "_new_raw_client", lambda: fake, raising=True)
+        app_llm.reset_client()
         return fake
 
     return install
-
-
-# ---------------------------------------------------------------------------
-# Tavily mocking
-# ---------------------------------------------------------------------------
-
-
-class _FakeTavily:
-    def __init__(self, results: list[dict] | None = None, *, raise_exc: Exception | None = None):
-        self.results = results if results is not None else [
-            {"title": "Example", "url": "https://example.com", "content": "Body"}
-        ]
-        self.raise_exc = raise_exc
-        self.calls: list[tuple[tuple, dict]] = []
-
-    def __call__(self, *args, **kwargs):  # `TavilyClient(api_key=...)` returns self
-        return self
-
-    def search(self, *args, **kwargs):
-        self.calls.append((args, kwargs))
-        if self.raise_exc is not None:
-            raise self.raise_exc
-        return {"results": self.results}
-
-
-@pytest.fixture
-def patch_tavily(monkeypatch):
-    """Replace `tavily.TavilyClient` with a deterministic fake.
-
-    Returns the fake so tests can inspect .calls or reconfigure .results.
-    """
-    fake = _FakeTavily()
-
-    import tavily
-
-    monkeypatch.setattr(tavily, "TavilyClient", fake, raising=True)
-    return fake

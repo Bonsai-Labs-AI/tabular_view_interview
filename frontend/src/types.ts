@@ -14,9 +14,24 @@ export interface Row {
   name: string;
 }
 
-export interface Source {
+/** A chunk of the arbitrator's document corpus backing a cell answer. */
+export interface Citation {
+  chunk_id: string;
+  filename: string;
   title: string;
-  url: string;
+  doc_type: string;
+  date: string | null;
+  section_path: string[];
+  page_start: number | null;
+  page_end: number | null;
+  /** Numbered paragraphs (¶); sub-numbered ones such as "45.1" are strings. */
+  paragraphs: (number | string)[];
+  /** Human-readable, e.g. "award.md · V. INTEREST · p. 12 · ¶¶ 45–47". */
+  citation: string;
+  /** Verbatim span of `excerpt`; empty when the model's quote couldn't be verified. */
+  quote: string;
+  /** Chunk text, capped around the quote. */
+  excerpt: string;
 }
 
 export interface Cell {
@@ -24,44 +39,71 @@ export interface Cell {
   row_id: string;
   column_id: string;
   status: "pending" | "working" | "done" | "failed";
-  value?: string;
-  confidence?: "low" | "medium" | "high";
-  reasoning?: string;
-  sources?: Source[];
+  /** Number of times a worker has claimed this cell. */
+  attempt: number;
+  value?: string | null;
+  confidence?: "low" | "medium" | "high" | null;
+  reasoning?: string | null;
+  citations?: Citation[] | null;
+  /** Short description of why the cell failed; set only while `status` is "failed". */
+  error?: string | null;
 }
+
+export type TableStatus = "draft" | "running" | "done";
 
 export interface ResearchTable {
   id: string;
   research_goal: string;
-  status: "draft" | "running" | "done" | "failed";
+  status: TableStatus;
+  /** Sequence number of the latest event reflected in this snapshot. */
+  last_seq: number;
   rows: Row[];
   columns: Column[];
   cells: Cell[];
 }
 
-export interface CellWorkingEvent {
-  type: "cell_working";
+/** Fields shared by every event on the table stream. */
+interface BaseEvent {
+  /** Per-table, strictly increasing; doubles as the SSE `id:`. */
+  seq: number;
+}
+
+interface BaseCellEvent extends BaseEvent {
+  cellId: string;
   rowId: string;
   columnId: string;
 }
 
-export interface CellDoneEvent {
+export interface CellPendingEvent extends BaseCellEvent {
+  type: "cell_pending";
+}
+
+export interface CellWorkingEvent extends BaseCellEvent {
+  type: "cell_working";
+  attempt: number;
+}
+
+export interface CellDoneEvent extends BaseCellEvent {
   type: "cell_done";
-  rowId: string;
-  columnId: string;
   value: string;
   confidence: "low" | "medium" | "high";
-  sources: Source[];
+  reasoning?: string | null;
+  citations: Citation[];
 }
 
-export interface CellFailedEvent {
+export interface CellFailedEvent extends BaseCellEvent {
   type: "cell_failed";
-  rowId: string;
-  columnId: string;
   error: string;
 }
 
-export type SSEEvent = CellWorkingEvent | CellDoneEvent | CellFailedEvent;
+export interface TableStatusEvent extends BaseEvent {
+  type: "table_status";
+  status: TableStatus;
+}
+
+export type CellEvent = CellPendingEvent | CellWorkingEvent | CellDoneEvent | CellFailedEvent;
+
+export type SSEEvent = CellEvent | TableStatusEvent;
 
 export interface ArbitratorDocument {
   id: string;

@@ -1,4 +1,4 @@
-from typing import Optional, List
+from typing import Optional, List, Union
 from pydantic import BaseModel
 
 
@@ -47,9 +47,24 @@ class RowOut(BaseModel):
     model_config = {"from_attributes": True}
 
 
-class Source(BaseModel):
+class Citation(BaseModel):
+    """A chunk of the arbitrator's corpus backing a cell answer.
+
+    Resolved server-side from the chunks retrieved during the cell's run,
+    so the UI can render it without fetching the document.
+    """
+    chunk_id: str
+    filename: str
     title: str
-    url: str
+    doc_type: str
+    date: Optional[str] = None
+    section_path: List[str] = []
+    page_start: Optional[int] = None
+    page_end: Optional[int] = None
+    paragraphs: List[Union[int, str]] = []
+    citation: str  # human-readable, e.g. "award.md · V. INTEREST · p. 12 · ¶¶ 45–47"
+    quote: str = ""  # verbatim span of the chunk; empty if the model's quote didn't match
+    excerpt: str = ""  # chunk text, capped around the quote
 
 
 class CellOut(BaseModel):
@@ -60,7 +75,9 @@ class CellOut(BaseModel):
     value: Optional[str] = None
     confidence: Optional[str] = None
     reasoning: Optional[str] = None
-    sources: Optional[List[Source]] = None
+    citations: Optional[List[Citation]] = None
+    attempt: int = 0
+    error: Optional[str] = None
 
     model_config = {"from_attributes": True}
 
@@ -69,6 +86,7 @@ class TableOut(BaseModel):
     id: str
     research_goal: str
     status: str
+    last_seq: int = 0
     rows: List[RowOut]
     columns: List[ColumnOut]
     cells: List[CellOut]

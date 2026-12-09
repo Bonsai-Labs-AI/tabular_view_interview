@@ -18,8 +18,8 @@ from app.schemas import (
     ProposeColumnsRequest,
     ProposeColumnsResponse,
     RenameColumnRequest,
+    Citation,
     RowOut,
-    Source,
     TableOut,
 )
 
@@ -70,11 +70,11 @@ async def test_cell_out_optional_fields_default_none():
     assert cell.value is None
     assert cell.confidence is None
     assert cell.reasoning is None
-    assert cell.sources is None
+    assert cell.citations is None
 
 
 @pytest.mark.asyncio
-async def test_cell_out_with_sources():
+async def test_cell_out_with_citations():
     cell = CellOut(
         id="c1",
         row_id="r1",
@@ -83,11 +83,48 @@ async def test_cell_out_with_sources():
         value="ans",
         confidence="high",
         reasoning="r",
-        sources=[Source(title="t", url="https://x.test")],
+        citations=[Citation(
+            chunk_id="award.md#3",
+            filename="award.md",
+            title="Final Award",
+            doc_type="final_award",
+            section_path=["V. INTEREST"],
+            page_start=12,
+            page_end=13,
+            paragraphs=[45, "45.1"],
+            citation="award.md · V. INTEREST · p. 12–13 · ¶¶ 45, 45.1",
+            quote="compound interest",
+            excerpt="45. The Tribunal awards compound interest.",
+        )],
     )
     raw = cell.model_dump()
     parsed = CellOut.model_validate(raw)
-    assert parsed.sources[0].url == "https://x.test"
+    c = parsed.citations[0]
+    assert c.chunk_id == "award.md#3"
+    assert c.paragraphs == [45, "45.1"]  # sub-numbered paragraphs stay strings
+    assert c.date is None
+
+
+@pytest.mark.asyncio
+async def test_cell_out_reads_citations_from_orm_json():
+    """Cell.citations is persisted as plain JSON dicts."""
+
+    class Stub:
+        id = "c1"
+        row_id = "r1"
+        column_id = "col1"
+        status = "done"
+        value = "ans"
+        confidence = "low"
+        reasoning = "r"
+        citations = [{
+            "chunk_id": "cv.md#0", "filename": "cv.md", "title": "CV", "doc_type": "cv",
+            "date": None, "section_path": [], "page_start": None, "page_end": None,
+            "paragraphs": [], "citation": "cv.md", "quote": "", "excerpt": "Yale",
+        }]
+
+    parsed = CellOut.model_validate(Stub())
+    assert parsed.citations[0].filename == "cv.md"
 
 
 @pytest.mark.asyncio

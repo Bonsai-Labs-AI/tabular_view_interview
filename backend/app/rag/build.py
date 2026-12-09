@@ -1,13 +1,17 @@
 """Offline indexing pipeline.
 
-Reads documents from data/documents/arb_<id>_*/*.md, chunks them, embeds
-each chunk with OpenAI, and writes per-arbitrator FAISS indexes plus
+Reads documents from data/documents/arb_<id>_*/*.md, parses them into
+structure-aware chunks (see `chunker`), embeds each chunk's contextual
+embed_text with OpenAI, and writes per-arbitrator FAISS indexes plus
 chunk metadata to <rag_index_dir>/<arbitrator_id>/.
 
 Run as:
     python -m app.rag.build              # build all arbitrators
     python -m app.rag.build --arbitrator arb_1
-    python -m app.rag.build --force      # rebuild even if manifest exists
+    python -m app.rag.build --force      # rebuild even if manifest is current
+
+An existing index is rebuilt automatically when its manifest was written
+by a different chunker version or with different chunking parameters.
 """
 from __future__ import annotations
 
@@ -15,14 +19,25 @@ import argparse
 import asyncio
 import json
 import logging
+import random
 from datetime import datetime, timezone
 from pathlib import Path
 
 import faiss
 import numpy as np
+from openai import APIConnectionError, APITimeoutError, InternalServerError, RateLimitError
 
 from ..config import settings
-from .chunker import chunk_document
+from .chunker import (
+    CHUNKER_VERSION,
+    MAX_TOKENS,
+    OVERLAP_MAX_TOKENS,
+    TARGET_TOKENS,
+    TOKENIZER,
+    build_embed_text,
+    chunk_blocks,
+    parse_document,
+)
 from .embeddings import EMBEDDING_DIM, EMBEDDING_MODEL, embed_texts
 
 _log = logging.getLogger(__name__)
@@ -30,6 +45,18 @@ _log = logging.getLogger(__name__)
 _CORPUS_ROOT = Path(__file__).resolve().parent.parent.parent.parent / "data" / "documents"
 
 EMBED_BATCH_SIZE = 100
+EMBED_CONCURRENCY = 4
+EMBED_MAX_ATTEMPTS = 6
+EMBED_BACKOFF_CAP = 60.0  # seconds
+_RETRYABLE = (RateLimitError, APIConnectionError, APITimeoutError, InternalServerError)
+
+CHUNKER_PARAMS = {
+    "version": CHUNKER_VERSION,
+    "tokenizer": TOKENIZER,
+    "target_tokens": TARGET_TOKENS,
+    "max_tokens": MAX_TOKENS,
+    "overlap_max_tokens": OVERLAP_MAX_TOKENS,
+}
 
 
 def _index_dir(arbitrator_id: str) -> Path:
@@ -54,40 +81,81 @@ def _list_arbitrators() -> list[tuple[str, Path]]:
 
 
 def _gather_chunks(arb_dir: Path) -> tuple[list[dict], list[str]]:
-    """Return (metadata, texts) for every chunk across every .md in the dir."""
+    """Return (metadata, embed_texts) for every chunk across every .md in the dir."""
     metadata: list[dict] = []
     texts: list[str] = []
     for md_file in sorted(arb_dir.glob("*.md")):
-        content = md_file.read_text(encoding="utf-8")
-        chunks = chunk_document(content)
-        doc_type = md_file.stem
-        for i, chunk in enumerate(chunks):
+        parsed = parse_document(md_file.read_text(encoding="utf-8"), filename=md_file.name)
+        meta = parsed.meta
+        for i, chunk in enumerate(chunk_blocks(parsed.blocks)):
+            embed_text = build_embed_text(meta, chunk)
             metadata.append({
+                "chunk_id": f"{md_file.name}#{i}",
                 "filename": md_file.name,
-                "doc_type": doc_type,
                 "chunk_index": i,
-                "text": chunk,
+                "doc_id": meta.doc_id,
+                "doc_type": meta.doc_type,
+                "title": meta.title,
+                "date": meta.date,
+                "section_path": chunk.section_path,
+                "page_start": chunk.page_start,
+                "page_end": chunk.page_end,
+                "paragraphs": chunk.paragraphs,
+                "speakers": chunk.speakers,
+                "text": chunk.text,
+                "embed_text": embed_text,
             })
-            texts.append(chunk)
+            texts.append(embed_text)
     return metadata, texts
+
+
+async def _embed_batch(batch: list[str], semaphore: asyncio.Semaphore) -> np.ndarray:
+    """Embed one batch, retrying transient/rate-limit errors with jittered backoff."""
+    async with semaphore:
+        for attempt in range(1, EMBED_MAX_ATTEMPTS + 1):
+            try:
+                return await embed_texts(batch)
+            except _RETRYABLE as exc:
+                if attempt == EMBED_MAX_ATTEMPTS:
+                    raise
+                delay = min(EMBED_BACKOFF_CAP, 2.0 ** attempt) + random.uniform(0, 1)
+                _log.warning(
+                    "Embedding batch failed (%s), attempt %d/%d; retrying in %.1fs",
+                    type(exc).__name__, attempt, EMBED_MAX_ATTEMPTS, delay,
+                )
+                await asyncio.sleep(delay)
+    raise AssertionError("unreachable")
 
 
 async def _embed_in_batches(texts: list[str]) -> np.ndarray:
     if not texts:
         return np.zeros((0, EMBEDDING_DIM), dtype="float32")
-    pieces: list[np.ndarray] = []
-    for start in range(0, len(texts), EMBED_BATCH_SIZE):
-        batch = texts[start : start + EMBED_BATCH_SIZE]
-        pieces.append(await embed_texts(batch))
+    semaphore = asyncio.Semaphore(EMBED_CONCURRENCY)
+    batches = [
+        texts[start : start + EMBED_BATCH_SIZE]
+        for start in range(0, len(texts), EMBED_BATCH_SIZE)
+    ]
+    # gather preserves order, so rows stay aligned with chunk metadata.
+    pieces = await asyncio.gather(*(_embed_batch(b, semaphore) for b in batches))
     return np.vstack(pieces)
+
+
+def _manifest_is_current(manifest_path: Path) -> bool:
+    try:
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    return manifest.get("chunker") == CHUNKER_PARAMS
 
 
 async def build_index_for(arbitrator_id: str, arb_dir: Path, *, force: bool) -> None:
     out_dir = _index_dir(arbitrator_id)
     manifest_path = out_dir / "manifest.json"
     if manifest_path.exists() and not force:
-        _log.info("Skipping %s — manifest exists (--force to rebuild)", arbitrator_id)
-        return
+        if _manifest_is_current(manifest_path):
+            _log.info("Skipping %s — manifest exists (--force to rebuild)", arbitrator_id)
+            return
+        _log.info("Rebuilding %s — index was built with a different chunker", arbitrator_id)
 
     metadata, texts = _gather_chunks(arb_dir)
     if not texts:
@@ -111,6 +179,7 @@ async def build_index_for(arbitrator_id: str, arb_dir: Path, *, force: bool) -> 
         "num_documents": len({m["filename"] for m in metadata}),
         "embedding_model": EMBEDDING_MODEL,
         "embedding_dim": embeddings.shape[1],
+        "chunker": CHUNKER_PARAMS,
         "built_at": datetime.now(timezone.utc).isoformat(),
     }
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")

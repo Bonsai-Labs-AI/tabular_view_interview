@@ -1,15 +1,16 @@
 import asyncio
 import json
+import logging
+from typing import AsyncIterator, Optional
 
-from openai import AsyncOpenAI
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, Header, HTTPException, Query
 from fastapi.responses import StreamingResponse
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from .. import orchestrator, sse
+from .. import events, llm, orchestrator, sse
 from ..config import settings
-from ..database import get_db
+from ..database import async_session, get_db
 from ..models import Cell, Row, Table, TableColumn
 from ..schemas import (
     CellOut,
@@ -24,6 +25,12 @@ from ..schemas import (
 )
 
 router = APIRouter()
+_log = logging.getLogger(__name__)
+
+# The SSE tail re-reads the event log at least this often, even without a
+# Redis wake-up, and sends a keep-alive comment after this much silence.
+TAIL_POLL_SECONDS = 2.0
+PING_SECONDS = 15.0
 
 PREDEFINED_ROWS = [
     {"id": "arb_1", "name": "Prof. Eleanor Vance"},
@@ -36,11 +43,13 @@ PREDEFINED_ROWS = [
 
 @router.post("/propose-columns", response_model=ProposeColumnsResponse)
 async def propose_columns(req: ProposeColumnsRequest):
-    client = AsyncOpenAI(api_key=settings.openai_api_key)
+    client = llm.client()
     arbitrator_names = [r["name"] for r in PREDEFINED_ROWS]
 
     response = await client.chat.completions.create(
-        model="gpt-4.1-mini",
+        model=settings.agent_model,
+        # Chat Completions only allows function tools on this model with reasoning off.
+        reasoning_effort="none",
         messages=[
             {
                 "role": "user",
@@ -48,7 +57,9 @@ async def propose_columns(req: ProposeColumnsRequest):
                     f"Research goal: {req.research_goal}\n\n"
                     f"Arbitrators to compare: {', '.join(arbitrator_names)}\n\n"
                     "Propose 4–6 research columns for this comparison table. "
-                    "Each column should be a distinct research dimension that can be investigated via web search."
+                    "Each column should be a distinct research dimension that can be investigated from "
+                    "each arbitrator's document corpus (CVs, awards, dissents, hearing transcripts, "
+                    "articles and news coverage)."
                 ),
             }
         ],
@@ -138,6 +149,7 @@ async def create_table(req: CreateTableRequest, db: AsyncSession = Depends(get_d
         id=table.id,
         research_goal=table.research_goal,
         status=table.status,
+        last_seq=table.last_seq,
         rows=[RowOut.model_validate(r) for r in rows],
         columns=[ColumnOut.model_validate(c) for c in columns],
         cells=[CellOut.model_validate(c) for c in cells],
@@ -146,6 +158,8 @@ async def create_table(req: CreateTableRequest, db: AsyncSession = Depends(get_d
 
 @router.get("/{table_id}", response_model=TableOut)
 async def get_table(table_id: str, db: AsyncSession = Depends(get_db)):
+    # Read the table (and its last_seq) before the cells: a change that lands
+    # in between is then also replayed from last_seq, never missed.
     table = await db.get(Table, table_id)
     if not table:
         raise HTTPException(status_code=404, detail="Table not found")
@@ -158,20 +172,42 @@ async def get_table(table_id: str, db: AsyncSession = Depends(get_db)):
         id=table.id,
         research_goal=table.research_goal,
         status=table.status,
+        last_seq=table.last_seq,
         rows=[RowOut.model_validate(r) for r in rows_result.scalars()],
         columns=[ColumnOut.model_validate(c) for c in columns_result.scalars()],
         cells=[CellOut.model_validate(c) for c in cells_result.scalars()],
     )
 
 
-@router.post("/{table_id}/start")
-async def start_table(table_id: str, db: AsyncSession = Depends(get_db)):
+async def _require_table(db: AsyncSession, table_id: str) -> Table:
     table = await db.get(Table, table_id)
     if not table:
         raise HTTPException(status_code=404, detail="Table not found")
+    return table
 
-    count = await orchestrator.start_table(db, table)
+
+@router.post("/{table_id}/start")
+async def start_table(table_id: str, db: AsyncSession = Depends(get_db)):
+    await _require_table(db, table_id)
+    try:
+        count = await orchestrator.start_table(table_id)
+    except orchestrator.DispatchError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
     return {"status": "started", "cell_count": count}
+
+
+@router.post("/{table_id}/retry-failed")
+async def retry_failed(table_id: str, db: AsyncSession = Depends(get_db)):
+    await _require_table(db, table_id)
+    try:
+        count = await orchestrator.retry_failed(table_id)
+    except orchestrator.DispatchError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
+    # The retry's events can follow the table's previous "done" on the
+    # stream; `last_seq` tells the client how far to follow it.
+    async with async_session() as fresh:
+        last_seq = await fresh.scalar(select(Table.last_seq).where(Table.id == table_id))
+    return {"status": "retrying", "cell_count": count, "last_seq": last_seq or 0}
 
 
 @router.patch("/{table_id}/columns/{column_id}", response_model=ColumnOut)
@@ -190,28 +226,68 @@ async def rename_column(
     return ColumnOut.model_validate(col)
 
 
-@router.get("/{table_id}/events")
-async def table_events(table_id: str):
-    async def generate():
-        async with sse.subscribe(table_id) as pubsub:
-            while True:
-                try:
-                    msg = await pubsub.get_message(
-                        ignore_subscribe_messages=True,
-                        timeout=30.0,
-                    )
-                except asyncio.CancelledError:
-                    return
-                if msg is None:
-                    yield ": ping\n\n"
-                    continue
-                data = msg.get("data")
-                if data is None:
-                    continue
-                yield f"data: {data}\n\n"
+def _parse_seq(value: Optional[str]) -> int:
+    try:
+        return max(0, int(value)) if value else 0
+    except ValueError:
+        return 0
 
+
+async def _wait_for_wakeup(pubsub, timeout: float) -> None:
+    if pubsub is None:
+        await asyncio.sleep(timeout)
+        return
+    await pubsub.get_message(ignore_subscribe_messages=True, timeout=timeout)
+
+
+async def _read_frames(table_id: str, after: int) -> list[tuple[int, str]]:
+    async with async_session() as db:
+        batch = await events.read_after(db, table_id, after)
+    return [(ev.seq, f"id: {ev.seq}\ndata: {json.dumps(events.to_wire(ev))}\n\n") for ev in batch]
+
+
+async def stream_events(table_id: str, after: int) -> AsyncIterator[str]:
+    """Replay the table's events after `after`, then follow new ones.
+
+    The DB log is authoritative; a Redis message only cuts the wait short.
+    If Redis is unavailable the tail falls back to polling.
+    """
+    last_seq = after
+    loop = asyncio.get_running_loop()
+    last_sent = loop.time()
+    async with sse.subscribe_or_none(table_id) as pubsub:
+        while True:
+            # Shielded so a client disconnect never abandons a connection mid-query.
+            batch = await asyncio.shield(_read_frames(table_id, last_seq))
+            for seq, frame in batch:
+                yield frame
+                last_seq = seq
+            if batch:
+                last_sent = loop.time()
+                continue
+
+            if loop.time() - last_sent >= PING_SECONDS:
+                yield ": ping\n\n"
+                last_sent = loop.time()
+            try:
+                await _wait_for_wakeup(pubsub, TAIL_POLL_SECONDS)
+            except Exception as exc:
+                _log.warning("Event wake-up channel for table %s lost, polling: %r", table_id, exc)
+                pubsub = None
+
+
+@router.get("/{table_id}/events")
+async def table_events(
+    table_id: str,
+    after: Optional[str] = Query(None),
+    last_event_id: Optional[str] = Header(None),
+):
+    # A short-lived session: the stream itself must not pin a connection.
+    async with async_session() as db:
+        await _require_table(db, table_id)
+    start = max(_parse_seq(last_event_id), _parse_seq(after), 0)
     return StreamingResponse(
-        generate(),
+        stream_events(table_id, start),
         media_type="text/event-stream",
         headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"},
     )

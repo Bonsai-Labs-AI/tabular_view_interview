@@ -25,8 +25,25 @@ dist/
 # Interview prep (not for the candidate-facing repo)
 /INTERVIEW_CHEATSHEET.*
 /INTERVIEW_SCORECARD.html
+/INTERVIEW_KIT.html
 /certification_questions.txt
 /ideas to investage/
+/corpus_gen/
 
 # Runtime logs
 /compose.log
+
+# RAG indexes are built from data/documents and hosted externally (too large for git)
+/data/rag_index/
+
+# Local Claude Code settings
+/.claude/
+
+# Local eval runs (app/evals/funnel.py)
+/data/evals/runs/
+
+# Interviewer-only: hidden chaos scenarios, reference fixes, contracts
+/interview/
+
+# Local chaos harness runs (app/chaos)
+/data/chaos/runs/

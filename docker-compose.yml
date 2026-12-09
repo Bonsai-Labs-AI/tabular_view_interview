@@ -40,7 +40,7 @@ services:
 
   worker:
     build: ./backend
-    command: celery -A app.queue worker --loglevel=info --queues=cells --concurrency=4
+    command: celery -A app.queue worker --pool=threads --concurrency=${WORKER_SLOTS:-4} -Q cells --loglevel=info
     env_file:
       - ./backend/.env
     environment:
@@ -59,6 +59,14 @@ services:
         condition: service_started
       rag-indexer:
         condition: service_completed_successfully
+
+  chaos:
+    build: ./backend
+    profiles: ["chaos"]
+    entrypoint: ["python", "-m", "app.chaos"]
+    environment: [CHAOS_REDIS_URL=redis://redis:6379, OPENAI_API_KEY=fake]
+    volumes: [./backend/app:/app/app, ./data:/data]
+    depends_on: [redis]
 
   frontend:
     build: ./frontend

@@ -1925,22 +1925,6 @@ anyio = ">=3.4.0,<5"
 full = ["httpx (>=0.22.0)", "itsdangerous", "jinja2", "python-multipart (>=0.0.7)", "pyyaml"]
 
 [[package]]
-name = "tavily-python"
-version = "0.3.9"
-description = "Python wrapper for the Tavily API"
-optional = false
-python-versions = ">=3.6"
-files = [
-    {file = "tavily_python-0.3.9-py3-none-any.whl", hash = "sha256:8cfdb20bae88625fc31f5576a0b119c00b09cb31d4b149c991740266d31d1f3a"},
-    {file = "tavily_python-0.3.9.tar.gz", hash = "sha256:753516a737dafa62104261ded925d4d543af6246423586e2a305c77124473514"},
-]
-
-[package.dependencies]
-httpx = "*"
-requests = "*"
-tiktoken = ">=0.5.1"
-
-[[package]]
 name = "tiktoken"
 version = "0.12.0"
 description = "tiktoken is a fast BPE tokeniser for use with OpenAI's models"
@@ -2426,4 +2410,4 @@ files = [
 [metadata]
 lock-version = "2.0"
 python-versions = "^3.11"
-content-hash = "f9e7389311c8ae6e30d54ce210ceb57c1747a71908e8089742e4ef7fc7a17081"
+content-hash = "eabc077dbed8377a3442258b027774793dee61e4d0b82ffc197202e51d70d3e4"
